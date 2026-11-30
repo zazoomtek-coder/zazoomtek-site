@@ -24,10 +24,11 @@ class ProductReviewSchemaTests(unittest.TestCase):
         )
         self.assertEqual(schema["@context"], "https://schema.org")
         graph = schema["@graph"]
-        review = next(node for node in graph if node.get("@type") == "Review")
+        article = next(node for node in graph if node.get("@type") == "Article")
         product = next(node for node in graph if node.get("@type") == "Product")
+        review = product["review"]
         self.assertEqual(product["name"], "Insta360 Luna Pro")
-        self.assertEqual(product["review"]["@id"], review["@id"])
+        self.assertEqual(article["headline"], row["title"])
         self.assertEqual(review["itemReviewed"]["@id"], product["@id"])
         self.assertEqual(review["reviewRating"]["ratingValue"], 8.8)
         self.assertEqual(review["reviewRating"]["bestRating"], 10)
