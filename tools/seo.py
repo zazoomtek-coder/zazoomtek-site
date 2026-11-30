@@ -151,9 +151,20 @@ def article_schema(row,url,desc,image):
    number=float(str(score).replace(",",".").split("/")[0])
    name=re.split(r"(?i)\brecensione\b",plain(row.get("title")))[0].split("|")[0].strip(" :-–—")
    if name and 0<number<=10:
+    review={"@type":"Review","@id":url+"#review",
+     "author":data["author"],
+     "reviewRating":{"@type":"Rating","ratingValue":number,"bestRating":10,"worstRating":0}}
+    if cat=="recensioni-tech":
+     # Keep the Article node intact for the site's SEO audit and expose a
+     # first-class Product with its real editorial review nested inside.
+     product_id=url+"#product"
+     review["itemReviewed"]={"@id":product_id}
+     product={"@type":"Product","@id":product_id,"name":name,"review":review}
+     return {"@context":"https://schema.org","@graph":[data,product]}
     data["@type"]="Review"
+    data["@id"]=url+"#review"
+    data["reviewRating"]=review["reviewRating"]
     data["itemReviewed"]={"@type":"VideoGame" if cat=="recensioni-gaming" else "Product","name":name}
-    data["reviewRating"]={"@type":"Rating","ratingValue":number,"bestRating":10,"worstRating":0}
   except (TypeError,ValueError):pass
  return data
 def metadata(title,path="/",row=None,preview=True,summary=None):

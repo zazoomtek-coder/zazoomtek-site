@@ -232,13 +232,17 @@ def run(project_root, output_root, rows, events):
     report_path = project_root / "build-trace-audit.json"
     report_path.write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n",
                            encoding="utf-8")
+    # Keep CI stdout bounded: the complete diagnostics are already saved
+    # in build-trace-audit.json. Printing every historical warning and every
+    # record can exceed hosted build log pipe capacity and abort a valid build.
     print("EDITORIAL TRACEABILITY AUDIT")
-    for warning in warnings:
-        print("WARNING: historical traceability:", warning, flush=True)
-    print(json.dumps({k: v for k, v in report.items() if k != "record_log"},
-                     ensure_ascii=False, indent=2))
-    for line in lines:
-        print(line, flush=True)
+    print("Sources:", json.dumps(raw_counts, ensure_ascii=False, sort_keys=True))
+    print("Records:", sum(raw_counts.values()), "| generated:", len(rows),
+          "| sitemap URLs:", len(sitemap_urls), "| archive pages:", len(archive_pages))
+    print("Historical warnings:", len(warnings), "| blocking errors:", len(errors))
+    for error in errors:
+        print("ERROR:", error, flush=True)
+    print("Full diagnostics: build-trace-audit.json")
     if errors:
         raise AssertionError("Editorial traceability audit failed: " +
                              str(len(errors)) + " unexplained/missing records or routes. " +
