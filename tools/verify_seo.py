@@ -212,7 +212,14 @@ def check_seo(root,rows,groups,preview):
    continue
   parser=MetaParser()
   parser.feed(p.read_text(encoding="utf-8"))
-  item=next((x for x in parser.ld if x.get("@type") in ("Article","NewsArticle","Review")),None)
+  # JSON-LD may be a single node or an @graph. Flatten graph nodes
+  # while retaining nested Product.review for the Product rich-result audit.
+  nodes=[]
+  for node in parser.ld:
+   if isinstance(node,dict):
+    nodes.extend(node.get("@graph",[]) if isinstance(node.get("@graph"),list) else [node])
+  item=next((x for x in nodes if x.get("@type") in ("Article","NewsArticle","Review")),None)
+  product=next((x for x in nodes if x.get("@type")=="Product"),None)
   article_issue=lambda message: (bad if critical else warnings).append((p.as_posix(),message))
   if not item:
    article_issue("no article schema")
@@ -228,8 +235,13 @@ def check_seo(root,rows,groups,preview):
   if str(row.get("category") or "").startswith("recensioni-"):
    from article_templates import score as actual_score,paragraphs
    rating=actual_score(row,paragraphs(row))
-   if rating is not None and float(rating.replace(",","."))>0 and (not item or item.get("@type")!="Review"):
-    article_issue("Visible review vote missing Review schema")
+   if rating is not None and float(rating.replace(",","."))>0:
+    if str(row.get("category"))=="recensioni-tech":
+     nested=product.get("review") if product else None
+     if not isinstance(nested,dict) or nested.get("@type")!="Review":
+      article_issue("Visible tech review vote missing nested Product.review schema")
+    elif not item or item.get("@type")!="Review":
+     article_issue("Visible review vote missing Review schema")
   else:
    if item.get("description")!=parser.meta.get("description"):
     article_issue("Article structured description mismatch")
