@@ -1,6 +1,96 @@
 {
   "posts": [
     {
+      "slug": "attacco-cyber-al-porto-di-livorno-quando-basta-colpire-i-computer-per-mettere-in-difficolta-un-intera-infrastruttura-strategica",
+      "title": "Attacco cyber al porto di Livorno, quando basta colpire i computer per mettere in difficoltà un'intera infrastruttura strategica",
+      "category": "speciali",
+      "image": "/assets/uploads/attacco-cyber-al-porto-di-livorno-quando-basta-colpire-i-computer-per-mettere-in-difficolta-un-intera-infrastruttura-strategica/7d3c89be26b345e0b668.jpg",
+      "body": [
+        {
+          "type": "heading",
+          "text": "Il caso di Livorno: un attacco informatico che ha coinvolto la gestione del porto"
+        },
+        {
+          "type": "paragraph",
+          "text": "Il 22 novembre 2026 un attacco informatico ha colpito i sistemi dell'Autorità di Sistema Portuale del Mar Tirreno Settentrionale, l'ente che gestisce gli scali di Livorno, Piombino e diversi porti dell'Arcipelago Toscano. L'intrusione ha provocato il blocco e il conseguente crash dei sistemi informatici, costringendo l'amministrazione a intervenire rapidamente per contenere l'incidente e impedire che eventuali compromissioni potessero propagarsi ad altri ambienti. La notizia è stata resa pubblica il 26 novembre, quando l'Autorità ha confermato l'accaduto e comunicato l'attivazione delle procedure di sicurezza. Tra le prime misure adottate c'è stata la disconnessione dalla rete dei computer presenti a Palazzo Rosciano, sede dell'ente, e nelle altre strutture dell'Autorità portuale. I tecnici hanno inoltre avviato l'isolamento dei sistemi potenzialmente coinvolti e predisposto un piano per il ripristino delle funzionalità. L'episodio è stato segnalato all'Agenzia per la cybersicurezza nazionale e alla Polizia Postale, chiamate a seguire gli approfondimenti necessari."
+        },
+        {
+          "type": "heading",
+          "text": "GTS3, il collegamento tra informatica e attività fisiche"
+        },
+        {
+          "type": "paragraph",
+          "text": "L'aspetto più interessante dal punto di vista tecnologico riguarda GTS3, la piattaforma utilizzata per controllare e identificare persone e veicoli che entrano ed escono dal porto. Il sistema comunica con i server dell'Autorità portuale e, proprio per evitare possibili rischi, è stato temporaneamente scollegato dalla rete durante le operazioni di contenimento. Questa scelta ha reso necessario ricorrere a procedure di emergenza per continuare a gestire gli accessi e mantenere i controlli di sicurezza. Il porto non è rimasto semplicemente senza computer: alcune attività fisiche hanno dovuto adattarsi all'indisponibilità di una piattaforma informatica dalla quale dipendevano. È proprio questo il punto evidenziato anche da NAIS attraverso l'analisi di Riccardo Margarito, Threat Intelligence Lead della società. Per mettere sotto pressione un'infrastruttura portuale non è indispensabile compromettere direttamente gru, impianti industriali o sistemi di movimentazione delle merci. Può essere sufficiente rendere indisponibili i server che supportano funzioni essenziali, come la gestione degli accessi. Quando i sistemi digitali e le attività operative sono strettamente collegati, un problema informatico può trasformarsi rapidamente in un problema organizzativo e logistico."
+        },
+        {
+          "type": "heading",
+          "text": "IT e OT: perché la distinzione non basta più"
+        },
+        {
+          "type": "paragraph",
+          "text": "Per comprendere il rischio bisogna distinguere due ambienti. Con IT si indicano le tecnologie informatiche utilizzate per gestire dati, server, account, comunicazioni e applicazioni aziendali. Con OT, invece, si identificano i sistemi tecnologici che controllano o monitorano processi e apparecchiature fisiche, come impianti industriali, macchinari e infrastrutture automatizzate. In passato questi ambienti erano spesso più separati. Oggi, invece, le organizzazioni li collegano per condividere informazioni, coordinare attività e automatizzare processi. Questa integrazione offre vantaggi importanti, ma crea anche nuove dipendenze. Un sistema operativo può continuare a essere tecnicamente funzionante e diventare comunque inutilizzabile se perde l'accesso a un servizio informatico necessario per autorizzare un'operazione, identificare un veicolo o recuperare informazioni. Il rischio, quindi, non riguarda soltanto la possibilità che un criminale prenda il controllo di un macchinario. Anche un'interruzione dei servizi digitali di supporto può provocare rallentamenti, procedure manuali, difficoltà di coordinamento e maggiori tempi di ripristino."
+        },
+        {
+          "type": "heading",
+          "text": "Non è un caso isolato: cosa è successo in Spagna e ad Ancona"
+        },
+        {
+          "type": "paragraph",
+          "text": "Un episodio che presenta analogie importanti si è verificato in Spagna. Il 4 novembre 2026 Salvamento Marítimo ha rilevato un attacco ransomware che ha costretto l'organizzazione a isolare diversi sistemi informatici. Tra quelli interessati figuravano SIGO, utilizzato per centralizzare le informazioni sulle emergenze, SIMAN, dedicato alla gestione della manutenzione della flotta, e Navision, impiegato per i processi amministrativi. L'incidente ha richiesto il ricorso a misure di contenimento e procedure alternative per recuperare e gestire alcune informazioni. Le fonti di Salvamento Marítimo hanno comunque dichiarato che le operazioni di soccorso sono proseguite regolarmente e che la capacità di risposta alle emergenze non è stata compromessa. È una differenza importante rispetto al caso di Livorno: in Spagna è stato confermato un ransomware, mentre per l'attacco italiano la natura dell'intrusione è ancora oggetto di accertamento. Anche il porto di Ancona era finito al centro di un grave incidente informatico. L'attacco, avvenuto l'11 dicembre 2025 e successivamente rivendicato dal gruppo Anubis, ha provocato la sottrazione di una parte delle informazioni dell'Autorità portuale. Nel gennaio 2026 l'ente ha comunicato che era stato sottratto circa il 2% dei dati in suo possesso, spiegando che le misure di sicurezza adottate avevano contribuito a limitare le conseguenze. Tre episodi differenti, ma accomunati da una questione fondamentale: la sicurezza informatica delle infrastrutture marittime non può essere valutata soltanto contando i sistemi direttamente compromessi. Bisogna considerare anche le attività che dipendono da quei sistemi e le conseguenze della loro eventuale indisponibilità."
+        },
+        {
+          "type": "heading",
+          "text": "ENISA e l'Europa: la cybersecurity dei porti è una questione strategica"
+        },
+        {
+          "type": "paragraph",
+          "text": "Il problema è riconosciuto anche a livello europeo. ENISA, l'Agenzia dell'Unione europea per la cybersicurezza, considera il settore dei trasporti un ambito particolarmente importante per la protezione delle infrastrutture critiche. Il comparto marittimo comprende autorità portuali, terminalisti, operatori, compagnie di navigazione e numerosi fornitori tecnologici, tutti potenzialmente coinvolti nella catena di sicurezza. Nelle proprie analisi ENISA ha evidenziato come il settore marittimo presenti ancora difficoltà nell'integrare sistemi OT tradizionali con infrastrutture digitali moderne, mantenendo contemporaneamente elevati livelli di affidabilità e sicurezza. La dipendenza da fornitori esterni e servizi interconnessi amplia ulteriormente la superficie di rischio. La direttiva europea NIS2 include il comparto marittimo tra i settori sottoposti a requisiti rafforzati di cybersicurezza. Per le organizzazioni interessate questo significa dover affrontare la gestione del rischio, la protezione dei sistemi, la preparazione agli incidenti e la continuità dei servizi essenziali con un approccio strutturato. Un altro segnale arriva da Cyber Europe 2026, l'esercitazione coordinata da ENISA che ha coinvolto infrastrutture ferroviarie e marittime europee in uno scenario di crisi informatica su larga scala. La simulazione ha messo alla prova la capacità di coordinamento e di risposta a interruzioni che interessano contemporaneamente più Paesi e reti di trasporto. Non è soltanto un esercizio teorico: dimostra quanto la continuità dei servizi dipenda dalla collaborazione tra soggetti pubblici, operatori e fornitori tecnologici."
+        },
+        {
+          "type": "heading",
+          "text": "Come si protegge un porto da un attacco informatico"
+        },
+        {
+          "type": "paragraph",
+          "text": "Secondo l'analisi condivisa da NAIS, la risposta non può limitarsi all'installazione di antivirus, firewall e strumenti di monitoraggio. Servono interventi che tengano conto delle dipendenze tra infrastrutture digitali e processi fisici. Il primo elemento è la visibilità: conoscere quali server, applicazioni e servizi sostengono ogni attività operativa. Senza una mappatura aggiornata, un'organizzazione potrebbe scoprire soltanto durante un attacco che un sistema apparentemente secondario è indispensabile per mantenere attivo un servizio critico. Il secondo riguarda la preparazione. La threat intelligence permette di seguire le minacce che stanno interessando lo stesso settore e di utilizzare queste informazioni per anticipare i rischi. Ma conoscere una minaccia non è sufficiente: bisogna stabilire in anticipo chi può autorizzare l'isolamento di un sistema, quali attività devono continuare e quali procedure alternative attivare. Il terzo elemento è architetturale. La segmentazione della rete permette di separare ambienti e servizi, limitando la possibilità che un incidente si propaghi. Una segmentazione più dinamica può consentire di isolare soltanto la parte compromessa, mantenendo operative le funzioni che non presentano segnali di compromissione, quando le condizioni tecniche e di sicurezza lo permettono. A tutto questo si aggiungono backup protetti e verificati, sistemi di ripristino, autenticazione robusta, controllo degli accessi privilegiati, aggiornamenti, formazione del personale e prove periodiche delle procedure di emergenza. La resilienza non consiste nel presumere che un attacco non riuscirà mai, ma nel prepararsi affinché un incidente non si trasformi in un'interruzione prolungata."
+        },
+        {
+          "type": "heading",
+          "text": "La vera sfida non è soltanto fermare gli hacker, ma continuare a lavorare"
+        },
+        {
+          "type": "paragraph",
+          "text": "Il caso di Livorno mette in evidenza una trasformazione spesso sottovalutata: la cybersecurity non è più una questione riservata ai reparti informatici. Riguarda la logistica, i trasporti, la sicurezza delle persone, la gestione delle merci e la capacità di un territorio di mantenere attivi i propri servizi essenziali. Un porto moderno è una rete complessa di sistemi, aziende, operatori e infrastrutture che devono funzionare in modo coordinato. Se una parte digitale diventa indisponibile, le conseguenze possono raggiungere anche attività che, apparentemente, non hanno nulla a che fare con i computer. Al 30 novembre 2026, gli accertamenti sull'attacco all'Autorità portuale di Livorno risultano ancora in corso. Non sono stati comunicati pubblicamente il gruppo responsabile, l'eventuale sottrazione di dati o una conferma dell'utilizzo di ransomware. È quindi importante non confondere le ipotesi tecniche con i fatti accertati. Ciò che emerge con chiarezza è invece la necessità di progettare infrastrutture capaci di resistere agli incidenti, isolare i sistemi compromessi senza bloccare inutilmente tutto il resto e continuare a garantire i servizi fondamentali. La domanda che ogni infrastruttura strategica dovrebbe porsi non è soltanto quanto sia difficile entrare nei suoi sistemi, ma quanto sia capace di continuare a funzionare quando una parte della rete viene colpita."
+        },
+        {
+          "type": "paragraph",
+          "text": "Secondo voi, porti, aeroporti e infrastrutture strategiche sono davvero preparati a continuare a operare durante un attacco informatico?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Rispondi su YouTube!"
+        }
+      ],
+      "studio_blocks": true,
+      "source": "studio-editor",
+      "author": "Alex",
+      "video_url": "",
+      "score": null,
+      "platform": "",
+      "cover_focus_x": 50,
+      "cover_focus_y": 50,
+      "cover_zoom": 100,
+      "cover_rotation": 0,
+      "pros": [],
+      "cons": [],
+      "updated_at": "2026-11-30T17:15:16.280Z",
+      "route_version": 2,
+      "public_slug": "attacco-cyber-porto-livorno-quando-basta-colpire-computer-mettere-di",
+      "public_path": "/speciali/attacco-cyber-porto-livorno-quando-basta-colpire-computer-mettere-di",
+      "date": "2026-11-30",
+      "published_at": "2026-11-30T17:15:27.251Z"
+    },
+    {
       "slug": "insta360-luna-pro-recensione-della-videocamera-gimbal-8k-con-ottica-leica",
       "title": "Insta360 Luna Pro, recensione della videocamera gimbal 8K con ottica Leica",
       "category": "recensioni-tech",
