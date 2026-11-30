@@ -152,8 +152,18 @@ def article_schema(row,url,desc,image):
    name=re.split(r"(?i)\brecensione\b",plain(row.get("title")))[0].split("|")[0].strip(" :-–—")
    if name and 0<number<=10:
     data["@type"]="Review"
-    data["itemReviewed"]={"@type":"VideoGame" if cat=="recensioni-gaming" else "Product","name":name}
+    data["@id"]=url+"#review"
     data["reviewRating"]={"@type":"Rating","ratingValue":number,"bestRating":10,"worstRating":0}
+    if cat=="recensioni-tech":
+     # Google Product snippets require the Product node itself to expose
+     # review, offers or aggregateRating. Link the verified editorial Review
+     # to a first-class Product node without inventing prices or offers.
+     product_id=url+"#product"
+     data["itemReviewed"]={"@id":product_id}
+     product={"@type":"Product","@id":product_id,"name":name,
+      "review":{"@id":url+"#review"}}
+     return {"@context":"https://schema.org","@graph":[data,product]}
+    data["itemReviewed"]={"@type":"VideoGame" if cat=="recensioni-gaming" else "Product","name":name}
   except (TypeError,ValueError):pass
  return data
 def metadata(title,path="/",row=None,preview=True,summary=None):
