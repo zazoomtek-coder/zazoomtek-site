@@ -23,6 +23,30 @@
       "channel_id": "UCJs0ZT10hUiPRD0UZtUpI1Q",
       "topic": "gaming",
       "first_seen_at": "2026-12-01T08:20:44+00:00"
+    },
+    {
+      "id": "UgkxsZag5fO8xuHkRDYcKA4_kNLlUbQoiKm2",
+      "text": "NEWS TECH: Cisco e AWS lanciano Splunk SecOps per la cybersecurity agentica\n\nCisco and AWS introduce Splunk SecOps on AWS.\nAutonomous AI agents accelerate threat detection and security investigations.\nThe beta launches at AWS re:Invent 2026, with general availability planned for 2027.\n\nCisco e Amazon Web Services annunciano Splunk SecOps su AWS, una nuova soluzione progettata per potenziare le operazioni di sicurezza informatica attraverso l'intelligenza artificiale agentica. La piattaforma combina l'esperienza di Splunk nella cybersecurity con i servizi AWS e Amazon Bedrock, mettendo a disposizione delle organizzazioni strumenti avanzati per individuare, analizzare e contrastare le minacce informatiche con maggiore rapidità, mantenendo gli analisti al centro delle decisioni.\n\nAGENTI IA PER UNA DIFESA ALLA VELOCITÀ DELLE MACCHINE\n\nLa soluzione introduce agenti di intelligenza artificiale capaci di monitorare continuamente le attività, valutare i rischi e condurre indagini sulle potenziali minacce. Sfruttando modelli linguistici di grandi dimensioni eseguiti tramite Amazon Bedrock, gli agenti possono classificare gli alert in base alla priorità, correlare eventi, raccogliere evidenze e suggerire le azioni più appropriate. Dopo gli interventi, sono inoltre in grado di verificarne i risultati, contribuendo ad accelerare il lavoro dei team di sicurezza e a ridurre i tempi necessari per individuare e gestire gli attacchi.\n\nGLI ANALISTI MANTENGONO IL CONTROLLO\n\nUno degli aspetti centrali di Splunk SecOps su AWS riguarda il rapporto tra automazione e supervisione umana. Gli agenti possono condurre le indagini, condividere informazioni e proporre interventi, ma la responsabilità delle decisioni rimane agli analisti. La piattaforma offre inoltre visibilità e tracciabilità sulle attività degli agenti, sugli strumenti utilizzati e sui meccanismi di orchestrazione, supportando le esigenze di governance e conformità normativa. È prevista anche la collaborazione con agenti AWS, tra cui AWS DevOps Agent, per collegare i flussi di lavoro di sicurezza e quelli operativi.\n\nINTEGRAZIONE CON L'ECOSISTEMA AWS\n\nCisco e AWS puntano a semplificare l'adozione della soluzione attraverso integrazioni native e funzionalità già configurate. I dati provenienti da Amazon CloudWatch e dall'ecosistema Splunk possono essere aggregati attraverso l'Open Cybersecurity Schema Framework, mentre le integrazioni con Amazon GuardDuty e AWS Security Hub agevolano l'implementazione e l'accesso alla telemetria di sicurezza. Sono inoltre disponibili funzionalità di rilevamento preconfigurate per ampliare la copertura delle minacce senza dover sviluppare da zero tutte le regole. La ricerca federata di Splunk permette infine di analizzare dati distribuiti direttamente sulle rispettive fonti, riducendo la necessità di trasferirli o duplicarli e contribuendo a contenere i costi.\n\nBETA A AWS RE:INVENT 2026, ARRIVO GENERALE NEL 2027\n\nSplunk SecOps su AWS sarà disponibile in versione beta durante AWS re:Invent 2026, in programma a Las Vegas dal 30 novembre al 4 dicembre. La distribuzione generale è invece prevista nel corso del 2027. La collaborazione ha già ricevuto riconoscimenti nell'ambito degli AWS Partner Awards 2026, con Splunk premiata nelle categorie Collaboration Partner of the Year - EMEA e Public Sector State or Local Government Technology Partner of the Year - United States. Cisco è stata inoltre selezionata tra i finalisti per AI Applications Partner of the Year – Global e Technology Partner of the Year – Global.\n\nDOMANDA PER LA COMMUNITY\nGli agenti IA autonomi diventeranno uno strumento indispensabile per contrastare gli attacchi informatici oppure la supervisione umana resterà sempre l'elemento decisivo?\n\nRispondi sul canale Youtube!\n\nSe ti piacciono tecnologia, gaming, unboxing e recensioni, segui ZazoomTek.\n\nSubscribe 🌐 zazoomtek.it ▶️ YouTube: @ZazoomTek ❤️ Patreon: ZazoomTek 🎵 TikTok: @zazoomtek 💬 WhatsApp: ZazoomTek",
+      "when": "2 minuti fa",
+      "image": "https://yt3.ggpht.com/PMQ3fXQDUkEljT_vo6l95-fcYAKKhYJfVvk2y0MAgYmeZ8dwMGQ6UDAHviiVhqxUP3k7BTYxhKkJ=s647-c-fcrop64=1,00000000966fffff-rw-nd-v1",
+      "images": [
+        {
+          "src": "https://yt3.ggpht.com/PMQ3fXQDUkEljT_vo6l95-fcYAKKhYJfVvk2y0MAgYmeZ8dwMGQ6UDAHviiVhqxUP3k7BTYxhKkJ=s1101-rw-nd-v1",
+          "caption": ""
+        }
+      ],
+      "url": "https://www.youtube.com/post/UgkxsZag5fO8xuHkRDYcKA4_kNLlUbQoiKm2",
+      "verified_detail": true,
+      "text_complete": true,
+      "text_source": "youtube-post-detail",
+      "title": "NEWS TECH: Cisco e AWS lanciano Splunk SecOps per la cybersecurity agentica",
+      "type": "news",
+      "date": "2026-12-01",
+      "published_at": "2026-12-01T08:48:45+00:00",
+      "rank": 0,
+      "channel_id": "UCJs0ZT10hUiPRD0UZtUpI1Q",
+      "topic": "tech",
+      "first_seen_at": "2026-12-01T08:50:43+00:00"
     }
   ]
 }
