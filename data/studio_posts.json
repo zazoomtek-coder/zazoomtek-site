@@ -1,6 +1,79 @@
 {
   "posts": [
     {
+      "slug": "cosori-e-levoit-celebrano-il-natale-con-una-selezione-di-idee-regalo-dedicate-alla-casa",
+      "title": "COSORI e Levoit celebrano il Natale con una selezione di idee regalo dedicate alla casa",
+      "category": "news-tech",
+      "image": "/assets/uploads/cosori-e-levoit-celebrano-il-natale-con-una-selezione-di-idee-regalo-dedicate-alla-casa/100c7d4d6bf746da8184.png",
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "Con l'avvicinarsi del Natale, COSORI e Levoit presentano una selezione di prodotti pensati per rendere la casa più funzionale, confortevole e accogliente. Le proposte spaziano dalla cucina alla qualità dell'aria, fino alla pulizia domestica, con dispositivi che combinano tecnologia, praticità e design. Tra le idee regalo figurano due friggitrici ad aria, un purificatore e un aspirapolvere senza fili."
+        },
+        {
+          "type": "heading",
+          "text": "COSORI ICONIC DUAL: DUE ZONE DI COTTURA INDIPENDENTI"
+        },
+        {
+          "type": "paragraph",
+          "text": "La COSORI ICONIC Dual in acciaio inossidabile è pensata per chi desidera preparare contemporaneamente ricette differenti. Le due zone di cottura indipendenti e i doppi motori a corrente continua permettono di gestire il flusso d'aria, mentre le funzioni Sync e Match semplificano la preparazione dei pasti. Il dispositivo supporta inoltre la gestione tramite app VeSync ed è realizzato con materiali privi di PFAS. Il design minimalista si accompagna a una garanzia limitata di cinque anni. Il prezzo al pubblico consigliato è di 369 euro."
+        },
+        {
+          "type": "heading",
+          "text": "COSORI TURBO TOWER PRO SMART: PRESTAZIONI E RISPARMIO DI SPAZIO"
+        },
+        {
+          "type": "paragraph",
+          "text": "La Turbo Tower Pro Smart offre una capacità complessiva di 10,8 litri e una struttura a doppio strato progettata per occupare fino al 41% di spazio in meno sul piano di lavoro rispetto al modello COSORI R901. La tecnologia Dual Blaze e il motore a corrente continua con cinque velocità della ventola puntano a garantire una cottura uniforme. Sono disponibili sette funzioni di cottura, rivestimento in ceramica privo di PFAS per entrambe le camere e connettività Wi-Fi con gestione tramite VeSync. Dal 7 al 20 dicembre sarà proposta su Amazon a 229,97 euro, rispetto al prezzo consigliato di 279,99 euro."
+        },
+        {
+          "type": "image",
+          "url": "/assets/uploads/cosori-e-levoit-celebrano-il-natale-con-una-selezione-di-idee-regalo-dedicate-alla-casa/1f23dc6984394aa4a785.png",
+          "alt": "",
+          "caption": "",
+          "align": "center",
+          "focus_x": 50,
+          "focus_y": 50,
+          "zoom": 100,
+          "rotation": 0
+        },
+        {
+          "type": "heading",
+          "text": "LEVOIT ELEVA 300X: ATTENZIONE ALLA QUALITÀ DELL'ARIA"
+        },
+        {
+          "type": "paragraph",
+          "text": "Per migliorare il comfort degli ambienti domestici, Levoit propone Eleva 300X, un purificatore dotato di tecnologia di rilevamento a tre canali, capace di monitorare la qualità dell'aria e adattare automaticamente il funzionamento alle condizioni rilevate. Attraverso l'app VeSync è possibile consultare informazioni in tempo reale, controllare la durata residua del filtro e visualizzare rapporti dettagliati. Il dispositivo utilizza un filtro True HEPA ermetico con una durata dichiarata fino a 24 mesi e offre diverse modalità operative, funzionamento silenzioso e analisi basata sull'intelligenza artificiale. Dal 7 al 20 dicembre sarà disponibile su Amazon a 139,99 euro, contro un prezzo consigliato di 169,99 euro."
+        },
+        {
+          "type": "heading",
+          "text": "LEVOIT LVAC-300: ASPIRAZIONE SENZA FILI"
+        },
+        {
+          "type": "paragraph",
+          "text": "La quarta proposta è l'aspirapolvere senza fili Levoit LVAC-300, progettato per semplificare le operazioni di pulizia quotidiana. Integra un sistema di filtraggio HEPA a cinque livelli, tecnologia Anti-Tangle per limitare l'accumulo di capelli nella spazzola e illuminazione LED per individuare più facilmente polvere e sporco. L'autonomia dichiarata arriva fino a 50 minuti con gli accessori oppure a 30 minuti con la spazzola per pavimenti, utilizzando la modalità Eco. Il dispositivo può essere impiegato anche in modalità portatile. Dal 7 al 20 dicembre sarà acquistabile su Amazon a 198,97 euro, rispetto al prezzo al pubblico consigliato di 249,99 euro."
+        }
+      ],
+      "studio_blocks": true,
+      "source": "studio-editor",
+      "author": "Gimmi",
+      "video_url": "",
+      "score": null,
+      "platform": "",
+      "cover_focus_x": 50,
+      "cover_focus_y": 50,
+      "cover_zoom": 100,
+      "cover_rotation": 0,
+      "pros": [],
+      "cons": [],
+      "updated_at": "2026-12-01T09:54:54.051Z",
+      "route_version": 2,
+      "public_slug": "cosori-levoit-celebrano-natale-selezione-idee-regalo-dedicate-casa",
+      "public_path": "/news/cosori-levoit-celebrano-natale-selezione-idee-regalo-dedicate-casa",
+      "date": "2026-12-01",
+      "published_at": "2026-12-01T09:54:55.032Z"
+    },
+    {
       "slug": "aion-2-il-nuovo-mmorpg-che-sta-conquistando-steam-tra-battaglie-spettacolari-grandi-ambizioni-e-polemiche",
       "title": "AION 2, il nuovo MMORPG che sta conquistando Steam tra battaglie spettacolari, grandi ambizioni e polemiche",
       "category": "speciali",
