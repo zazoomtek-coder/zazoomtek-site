@@ -1,6 +1,104 @@
 {
   "posts": [
     {
+      "slug": "gta-6-su-ps5-standard-le-migliori-impostazioni-di-grafica-e-gameplay",
+      "title": "GTA 6 su PS5 standard, le migliori impostazioni di grafica e gameplay",
+      "category": "guide",
+      "image": "/assets/uploads/gta-6-su-ps5-standard-le-migliori-impostazioni-di-grafica-e-gameplay/458a6c23f5d445eebb24.jpg",
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "Scopri come configurare GTA 6 su PS5 standard con le migliori impostazioni di grafica, telecamera, mira, controlli DualSense e HUD per giocare al meglio."
+        },
+        {
+          "type": "paragraph",
+          "text": "Grand Theft Auto VI offre un mondo particolarmente ricco di dettagli, effetti visivi e situazioni dinamiche. Per godersi al meglio l'esperienza su PlayStation 5 standard è importante configurare correttamente le impostazioni disponibili, intervenendo soprattutto su telecamera, sensibilità dei controlli, assistenza alla mira e qualità dell'immagine. Non tutte le opzioni possono essere modificate liberamente: GTA 6 non mette a disposizione un selettore tra modalità Grafica e Prestazioni, ma permette comunque di personalizzare numerosi parametri che incidono concretamente sull'esperienza di gioco."
+        },
+        {
+          "type": "heading",
+          "text": "Come accedere alle impostazioni di GTA 6"
+        },
+        {
+          "type": "paragraph",
+          "text": "Per iniziare bisogna premere il pulsante Options del DualSense, aprire il menu di pausa e selezionare Impostazioni. Attraverso i tasti L1 e R1 è possibile spostarsi tra le diverse schede dedicate a controlli, controller, gameplay, display, interfaccia, telecamera e audio. Ogni sezione contiene parametri specifici e permette di ripristinare le configurazioni originali attraverso le opzioni Restore Default e Restore All."
+        },
+        {
+          "type": "heading",
+          "text": "Migliori impostazioni grafiche su PS5 standard"
+        },
+        {
+          "type": "paragraph",
+          "text": "La prima cosa da chiarire riguarda le prestazioni: su PS5 standard non è possibile selezionare una modalità Performance a 60 FPS oppure una modalità Quality. Il gioco utilizza una configurazione grafica prestabilita con obiettivo di 30 FPS. Le regolazioni disponibili riguardano soprattutto la visualizzazione e gli effetti. Per ottenere un'immagine più pulita durante gli spostamenti consigliamo Motion Blur Strength a 0, oppure 1 se si preferisce conservare una leggera sfocatura cinematografica. Se il televisore supporta HDR, attivare la funzione e procedere prima alla calibrazione dalle impostazioni video della PS5, completando successivamente quella presente nel gioco. Per High-Contrast Shaders consigliamo di mantenere la configurazione predefinita, intervenendo soltanto quando si desidera una maggiore evidenziazione degli elementi visivi."
+        },
+        {
+          "type": "heading",
+          "text": "Le migliori impostazioni per la telecamera"
+        },
+        {
+          "type": "paragraph",
+          "text": "La telecamera può influenzare notevolmente il comfort durante le sessioni più lunghe. Consigliamo di disattivare Camera Shake per evitare oscillazioni eccessive durante combattimenti, incidenti e spostamenti. Camera Bob può essere ridotto a 0-3 per limitare i movimenti dello schermo mentre il personaggio cammina o corre. Per la guida, Vehicle Camera Height su High permette di ottenere una visuale più ampia della strada e dell'ambiente circostante. Anche le inquadrature cinematografiche degli incidenti e delle eliminazioni possono essere ridotte a 0 o 1 per tornare più rapidamente all'azione."
+        },
+        {
+          "type": "heading",
+          "text": "Migliori impostazioni per mira e combattimenti"
+        },
+        {
+          "type": "paragraph",
+          "text": "La modalità di puntamento consigliata per la maggior parte dei giocatori è Partial, che offre un buon equilibrio tra assistenza automatica e controllo manuale. Come punto di partenza è possibile utilizzare Aim Assist Strength a 4. Chi preferisce un'esperienza più semplice può scegliere Lock-On con assistenza a 3, mentre gli utenti più esperti possono provare Free Aim con assistenza a 0. Consigliamo inoltre di mantenere attivi Shooting Assist, Drive-By Assist e Quick Draw, soprattutto durante le prime ore di gioco. Projectile Arc dovrebbe essere attivato per visualizzare la traiettoria degli oggetti lanciati, una funzione particolarmente utile durante gli scontri."
+        },
+        {
+          "type": "heading",
+          "text": "Sensibilità del DualSense e controlli"
+        },
+        {
+          "type": "paragraph",
+          "text": "Per la sensibilità della telecamera consigliamo di partire dal valore 7 e salire gradualmente fino a 8 o 9 se i movimenti risultano troppo lenti. Per la mira è preferibile iniziare dal valore predefinito e modificarlo soltanto dopo aver provato diverse situazioni di combattimento. La Deadzone degli stick può essere ridotta dal valore predefinito 4 a 2 o 3, ma soltanto se il controller non presenta problemi di stick drift. Aim Response Curve può inizialmente rimanere su Standard. Per quanto riguarda il DualSense, le vibrazioni e i grilletti adattivi possono essere personalizzati: mantenerli attivi offre un'esperienza più immersiva, mentre disattivare Adaptive Triggers Resistance può rendere più immediata la pressione dei pulsanti durante le sessioni competitive o prolungate."
+        },
+        {
+          "type": "heading",
+          "text": "Movimento e HUD"
+        },
+        {
+          "type": "paragraph",
+          "text": "Per esplorare Leonida consigliamo Movement Speed su Run, mentre Fast Walk può risultare più controllabile nelle situazioni che richiedono movimenti precisi. Per il combattimento è possibile utilizzare Fast Walk come compromesso tra mobilità e controllo. Attivare Subtitles permette di seguire tutti i dialoghi, mentre Street Names facilita l'orientamento durante gli spostamenti. La dimensione degli elementi dell'interfaccia dovrebbe essere regolata in base alla distanza dal televisore, soprattutto quando si gioca su schermi di grandi dimensioni."
+        },
+        {
+          "type": "heading",
+          "text": "Impostazioni consigliate per il televisore"
+        },
+        {
+          "type": "paragraph",
+          "text": "Per completare la configurazione della PS5 è importante intervenire anche sul televisore. Attivare la modalità Gioco, disabilitare le elaborazioni video che aumentano il ritardo dei comandi e utilizzare una calibrazione HDR corretta. Evitare di aumentare artificialmente nitidezza e saturazione: una resa naturale permette di apprezzare meglio l'illuminazione, i colori e i dettagli dell'ambientazione."
+        },
+        {
+          "type": "heading",
+          "text": "Conclusioni"
+        },
+        {
+          "type": "paragraph",
+          "text": "La configurazione ideale di GTA 6 su PS5 standard non richiede modifiche particolarmente complicate. Ridurre il motion blur, limitare le oscillazioni della telecamera, calibrare HDR e migliorare la sensibilità dei controlli permette di ottenere un'esperienza più confortevole e precisa. Non è possibile sbloccare una modalità a 60 FPS attraverso le impostazioni, ma intervenendo sui parametri disponibili è possibile personalizzare sensibilmente il modo di giocare."
+        }
+      ],
+      "studio_blocks": true,
+      "source": "studio-editor",
+      "author": "Beppe",
+      "video_url": "",
+      "score": null,
+      "platform": "",
+      "cover_focus_x": 50,
+      "cover_focus_y": 50,
+      "cover_zoom": 100,
+      "cover_rotation": 0,
+      "pros": [],
+      "cons": [],
+      "updated_at": "2026-12-01T09:15:44.144Z",
+      "route_version": 2,
+      "public_slug": "gta-6-ps5-standard-migliori-impostazioni-grafica-gameplay",
+      "public_path": "/guide/gta-6-ps5-standard-migliori-impostazioni-grafica-gameplay",
+      "date": "2026-12-01",
+      "published_at": "2026-12-01T09:15:45.388Z"
+    },
+    {
       "slug": "attacco-cyber-al-porto-di-livorno-quando-basta-colpire-i-computer-per-mettere-in-difficolta-un-intera-infrastruttura-strategica",
       "title": "Attacco cyber al porto di Livorno, quando basta colpire i computer per mettere in difficoltà un'intera infrastruttura strategica",
       "category": "speciali",
