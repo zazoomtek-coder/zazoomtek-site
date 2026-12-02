@@ -1,3 +1,28 @@
 {
-  "posts": []
+  "posts": [
+    {
+      "id": "UgkxlF9bS3QP9WHTFN7r0UZW5pkdu-wvUXsK",
+      "text": "NEWS TECH: Sony estende Camera Authenticity Solution ai fotografi con il nuovo servizio Camera Verify\nSony introduces Camera Verify, extending its authenticity solution to professional and individual photographers.\nThe service provides shareable online reports confirming how photos were captured and edited.\nThe initiative aims to strengthen trust in photography as generative AI becomes more advanced.\n\nCon la diffusione dell’intelligenza artificiale generativa, distinguere una fotografia realmente scattata con una fotocamera da un’immagine creata o manipolata digitalmente sta diventando sempre più difficile. Per affrontare questa sfida, Sony estende la propria Camera Authenticity Solution, finora destinata principalmente alle redazioni giornalistiche, anche ai fotografi professionisti e ai singoli utenti. Dal 2 dicembre 2026 arriva Camera Verify, un servizio che permette di verificare l’autenticità delle fotografie e condividere i risultati attraverso report online, da allegare ai contenuti pubblicati sui social network o da consegnare ai clienti.\n\nCOME FUNZIONA CAMERA VERIFY\n\nIl servizio genera un rapporto digitale che attesta se una fotografia è stata acquisita con una fotocamera Sony compatibile, riepiloga le modifiche apportate all'immagine e identifica il fotografo che ha emesso il report. Al momento dello scatto, la fotocamera aggiunge una firma digitale contenente informazioni sull'origine dell'immagine. Il risultato della verifica può essere condiviso attraverso un URL, consentendo a chi osserva la fotografia di consultare le informazioni disponibili sulla sua provenienza.\n\nVERIFICA 3D E PROTEZIONE DALLA MANIPOLAZIONE\n\nUna delle funzionalità più interessanti è la tecnologia di verifica basata sulle informazioni di profondità 3D raccolte dalla fotocamera durante l'esposizione. Questa analisi può contribuire a dimostrare che è stato fotografato direttamente un soggetto tridimensionale, anziché una fotografia riprodotta su un monitor, uno schermo o una superficie stampata. Il sistema analizza inoltre le modifiche apportate all'immagine, offrendo ulteriori elementi per comprenderne il percorso di elaborazione. La verifica dipende comunque dalle condizioni di scatto e da altri fattori e non sempre può produrre una determinazione.\n\nREPORT PERSONALIZZABILI E ABBONAMENTI\n\nI fotografi possono scegliere quali informazioni mostrare nel rapporto Camera Verify, anche se alcuni elementi sono obbligatori. I risultati comprendono i dati relativi all'acquisizione, il nome del fotografo e la data e l'ora dello scatto. Il servizio prevede un piano gratuito e due piani a pagamento. Per utilizzarlo sono necessari una licenza a pagamento per la firma digitale, da installare su una fotocamera Sony compatibile, e la registrazione alla piattaforma Camera Verify. Sono supportate le fotografie JPEG e RAW in formato ARW, mentre i video non sono attualmente inclusi.\n\nFOTOCAMERE COMPATIBILI E RUOLO DI SONY NEL C2PA\n\nA dicembre 2026, i modelli compatibili comprendono Alpha 1 II, Alpha 1, Alpha 9 III, Alpha 7R VI, Alpha 7R V, Alpha 7S III, Alpha 7V e Alpha 7 IV, oltre alle fotocamere Cinema Line FX3 e FX30. Sony sviluppa la propria Camera Authenticity Solution dal 2023, dopo averla introdotta nel settore giornalistico e averne sperimentato l'utilizzo anche durante eventi sportivi internazionali. L'azienda partecipa inoltre alla Coalition for Content Provenance and Authenticity (C2PA), organizzazione impegnata nella definizione di standard aperti per documentare l'origine e le modifiche dei contenuti digitali. Sony fa parte del comitato direttivo dal marzo 2022 e ne assume la copresidenza a partire da dicembre 2026.\n\nCamera Verify rappresenta un passo importante per la trasparenza nel mondo della fotografia, soprattutto in un periodo in cui le immagini generate dall'intelligenza artificiale rendono sempre più complesso riconoscere l'origine dei contenuti. È però importante chiarire che il servizio certifica aspetti tecnici relativi all'acquisizione e alla provenienza dell'immagine, non la veridicità di ciò che viene rappresentato: una fotografia autenticata non costituisce automaticamente la prova che la scena documentata sia reale o che il contesto raccontato sia corretto.\n\nDOMANDA PER LA COMMUNITY\nCon la diffusione delle immagini generate dall'intelligenza artificiale, ritenete che sistemi come Camera Verify diventeranno indispensabili per distinguere le fotografie autentiche da quelle artificiali o manipolate?\nRispondi sul canale Youtube!\n\nSe ti piacciono tecnologia, gaming, unboxing e recensioni, segui ZazoomTek.\n\nSubscribe 🌐 zazoomtek.it ▶️ YouTube: @ZazoomTek ❤️ Patreon: ZazoomTek 🎵 TikTok: @zazoomtek 💬 WhatsApp: ZazoomTek",
+      "when": "1 minuto fa",
+      "image": "https://yt3.ggpht.com/fPpjbkv7CON7w6VtZEwIeV2eE9wxUjnmzjXODdXbJXyUixSCeRy6ZZIl9-1L6nAeFOVQ8dpn7cHgkg=s581-c-fcrop64=1,0d9600009ad6ffff-rw-nd-v1",
+      "images": [
+        {
+          "src": "https://yt3.ggpht.com/fPpjbkv7CON7w6VtZEwIeV2eE9wxUjnmzjXODdXbJXyUixSCeRy6ZZIl9-1L6nAeFOVQ8dpn7cHgkg=s1053-rw-nd-v1",
+          "caption": ""
+        }
+      ],
+      "url": "https://www.youtube.com/post/UgkxlF9bS3QP9WHTFN7r0UZW5pkdu-wvUXsK",
+      "verified_detail": true,
+      "text_complete": true,
+      "text_source": "youtube-post-detail",
+      "title": "NEWS TECH: Sony estende Camera Authenticity Solution ai fotografi con il nuovo servizio Camera Verify",
+      "type": "news",
+      "date": "2026-12-02",
+      "published_at": "2026-12-02T11:04:45+00:00",
+      "rank": 0,
+      "channel_id": "UCJs0ZT10hUiPRD0UZtUpI1Q",
+      "topic": "tech",
+      "first_seen_at": "2026-12-02T11:05:44+00:00"
+    }
+  ]
 }
