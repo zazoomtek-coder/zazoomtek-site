@@ -175,6 +175,15 @@ def verify_post_details(items, workers=4):
   verified.append(merged)
  return verified
 
+
+def trim_youtube_promo_tail(text):
+ """Stop imported Community text immediately after the required closing sentence."""
+ if not isinstance(text, str):
+  return text
+ pattern=re.compile(re.escape("Se ti piacciono tecnologia, gaming, unboxing e recensioni, segui ZazoomTek.").replace(r"\ ",r"\s+"),re.IGNORECASE)
+ match=pattern.search(text)
+ return text[:match.end()].rstrip() if match else text
+
 def post_records(root):
  found={}
  for container in walk(root):
@@ -321,7 +330,8 @@ def discover(limit=160,max_pages=12,known_ids=None):
  collected=verify_post_details(candidates)
  output=[]
  for ix,item in enumerate(collected):
-  text=item["text"].strip()
+  text=trim_youtube_promo_tail(item["text"].strip())
+  item["text"]=text
   title,kind=title_type(text)
   if not kind or len(text)<60:continue
   date=date_from_relative(item.get("when",""),reference)
