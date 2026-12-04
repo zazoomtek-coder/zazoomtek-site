@@ -1,52 +1,52 @@
 {
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "items": [
     {
       "source": "HDblog",
-      "title": "TinyGo 0.45 abilita il Wi-Fi sulle schede con ESP32-C6",
-      "url": "https://www.hdblog.it/hardware/articoli/n678445/tinygo-045-esp32-c6-wifi-espradio-compilatore-go/",
-      "image": "https://hd2.tudocdn.net/1389558?w=660",
-      "date": "2026-12-03",
+      "title": "Qualcomm presto triplicherà le capacità di elaborazione AI degli smartphone",
+      "url": "https://www.hdblog.it/smartphone/articoli/n679326/qualcomm-coprocessore-ai-locale-smartphone/",
+      "image": "https://hd2.tudocdn.net/1377595?w=660",
+      "date": "2026-12-04",
       "from_feed": true
     },
     {
       "source": "SmartWorld",
-      "title": "Recensione Fujifilm Instax Pal 2: la micro fotocamera (istantanea) che ha senso, ma costa cara",
-      "url": "https://www.smartworld.it/recensioni/fujifilm-instax-pal-2",
-      "image": "https://www.smartworld.it/images/2026/12/03/fujifilm-instax-mini-pal-2-def-017-wm-orig.jpg",
-      "date": "2026-12-03",
+      "title": "Microsoft abbandona i driver storici di Windows: cosa succede a USB, FireWire e porte seriali?",
+      "url": "https://www.smartworld.it/news/microsoft-abbandona-driver-windows-usb-firewire.html",
+      "image": "https://www.smartworld.it/wp-content/uploads/2016/05/pc-final.jpg",
+      "date": "2026-12-04",
       "from_feed": true
     },
     {
       "source": "DDay.it",
-      "title": "Samsung Secrets: con Q-Symphony TV e soundbar lavorano insieme per un audio davvero immersivo",
-      "url": "https://www.dday.it/redazione/59733/samsung-secrets-con-q-symphony-cosi-tv-e-soundbar-lavorano-insieme-per-un-audio-davvero-immersivo",
+      "title": "Claude è anche su Apple Watch, ma ci si può solo parlare",
+      "url": "https://www.dday.it/news/45/claude-e-anche-su-apple-watch-ma-ci-si-puo-solo-parlare",
       "image": "",
-      "date": "2026-12-03",
+      "date": "2026-12-04",
       "from_feed": true
     },
     {
       "source": "Tom's Hardware",
-      "title": "Termostato SwitchBot a 28,99€, il caldo segue i tuoi orari",
-      "url": "https://www.tomshw.it/altro/termostato-switchbot-a-2899eur-il-caldo-segue-i-tuoi-orari",
-      "image": "https://cdn.tomshw.it/storage/media/2026/12/128323/tomshw-offer-2423220.png",
-      "date": "2026-12-03",
+      "title": "iPhone 17 Pro scende sotto i 1100€! Copia questo coupon e risparmia subito",
+      "url": "https://www.tomshw.it/smartphone/iphone-17-pro-256gb-su-ebay-a-soli-1079eur-2026-12-04",
+      "image": "https://cdn.tomshw.it/storage/media/2026/12/128463/iphone-17-pro-256gb-su-ebay-a-soli-1079eur-2026-12-04-2OfClHo0pd71gga8sjn7e38jcY.png",
+      "date": "2026-12-04",
       "from_feed": true
     },
     {
       "source": "Hardware Upgrade",
-      "title": "Basta toccarsi le dita per suonare: il guanto MIDI open source funziona con ogni DAW",
-      "url": "https://www.hwupgrade.it/news/scienza-tecnologia/basta-toccarsi-le-dita-per-suonare-il-guanto-midi-open-source-funziona-con-ogni-daw_162997.html",
+      "title": "MAI-Transcribe-2.5 trascrive un'ora di audio in meno di 6 secondi a 0,10 dollari",
+      "url": "https://www.hwupgrade.it/news/web/mai-transcribe-25-trascrive-un-ora-di-audio-in-meno-di-6-secondi-a-0-10-dollari_163031.html",
       "image": "",
-      "date": "2026-12-03",
+      "date": "2026-12-04",
       "from_feed": true
     },
     {
       "source": "Punto Informatico",
-      "title": "Geolocalizzazione lavoratori: multa di 2 milioni a Securitalia",
-      "url": "https://www.punto-informatico.it/geolocalizzazione-lavoratori-multa-2-milioni-securitalia/",
-      "image": "https://www.punto-informatico.it/app/uploads/2026/12/Sicuritalia.jpg",
-      "date": "2026-12-03",
+      "title": "Oral-B iO 2 ha un rapporto qualità prezzo praticamente imbattibile",
+      "url": "https://www.punto-informatico.it/oral-b-io-2-ha-rapporto-qualita-prezzo-praticamente-imbattibile/",
+      "image": "https://www.punto-informatico.it/app/uploads/2026/12/oral-b-io-2-ha-rapporto-qualita-prezzo-praticamente-imbattibile.jpg",
+      "date": "2026-12-04",
       "from_feed": true
     }
   ]
