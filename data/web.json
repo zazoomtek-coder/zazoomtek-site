@@ -1,52 +1,52 @@
 {
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "items": [
     {
       "source": "HDblog",
-      "title": "Ho creato un'app con l'AI, ma pubblicarla è un'altra storia | Parte 4",
-      "url": "https://www.hdblog.it/android/speciali/n679354/foldrive-ai-play-store-parte-4/",
-      "image": "https://hd2.tudocdn.net/1390309?w=660",
-      "date": "2026-12-06",
+      "title": "Un border router Thread super economico perfetto per Home Assistant, con ESP32",
+      "url": "https://www.hdblog.it/domotica/articoli/n679534/esp32-border-router-thread-firmware-modding/",
+      "image": "https://hd2.tudocdn.net/1357745?w=660",
+      "date": "2026-12-07",
       "from_feed": true
     },
     {
       "source": "SmartWorld",
-      "title": "Android 18 Beta 1 è disponibile per i Pixel, con due mesi di anticipo rispetto ad Android 17",
-      "url": "https://www.smartworld.it/news/android-18-beta-1-pixel.html",
-      "image": "https://www.smartworld.it/images/2026/08/26/google-pixel-11-def-08-orig.jpg",
-      "date": "2026-12-06",
+      "title": "LEGO Speed Champions di Ritorno al futuro scende al prezzo più basso di sempre: regalo facile per i fan",
+      "url": "https://www.smartworld.it/news/lego-speed-champions-macchina-tempo-ritorno-al-futuro-offerta.html",
+      "image": "https://www.smartworld.it/images/2026/01/04/recensione-lego-speed-champions-macchina-del-tempo-di-ritorno-al-futuro-cover-1-orig.jpg",
+      "date": "2026-12-07",
       "from_feed": true
     },
     {
       "source": "DDay.it",
-      "title": "Allerta crittografia, sono state OpenAI e Anthropic ad avvisare il governo USA",
-      "url": "https://www.dday.it/redazione/59768/allerta-crittografia-sono-state-openai-e-anthropic-ad-avvisare-il-governo-usa-",
+      "title": "Meta risponde a ChatGPT: Muse arriva a sorpresa in Italia. È l'IA che lavora al posto nostro",
+      "url": "https://www.dday.it/redazione/59777/meta-risponde-a-chatgpt-muse-arriva-a-sorpresa-in-italia-e-lia-che-lavora-al-posto-nostro",
       "image": "",
-      "date": "2026-12-06",
+      "date": "2026-12-07",
       "from_feed": true
     },
     {
       "source": "Tom's Hardware",
-      "title": "Insta360 Link 2 ti segue mentre presenti, in 4K a 169€",
-      "url": "https://www.tomshw.it/altro/insta360-link-2-ti-segue-mentre-presenti-in-4k-a-169eur",
-      "image": "https://cdn.tomshw.it/storage/media/2026/12/128699/tomshw-offer-2443669.png",
-      "date": "2026-12-06",
+      "title": "Google Pixel 10a sotto i 400€, sette anni di aggiornamenti per tenerlo a lungo",
+      "url": "https://www.tomshw.it/smartphone/google-pixel-10a-sotto-i-400eur-sette-anni-di-aggiornamenti-per-tenerlo-a-lungo",
+      "image": "https://cdn.tomshw.it/storage/media/2026/12/128781/tomshw-offer-2444644.png",
+      "date": "2026-12-07",
       "from_feed": true
     },
     {
       "source": "Hardware Upgrade",
-      "title": "Corsair sospende le spedizioni dei dissipatori a liquido NAUTILUS II: rischio perdite. Cosa succede ora",
-      "url": "https://www.hwupgrade.it/news/periferiche/corsair-sospende-le-spedizioni-dei-dissipatori-a-liquido-nautilus-ii-rischio-perdite-cosa-succede-ora_163092.html",
+      "title": "Amazon, nuove offerte su robot aspirapolvere, Echo, iPhone e TV: c'è anche un coupon da 200 euro",
+      "url": "https://www.hwupgrade.it/news/multimedia/amazon-nuove-offerte-su-robot-aspirapolvere-echo-iphone-e-tv-c-e-anche-un-coupon-da-200-euro_163133.html",
       "image": "",
-      "date": "2026-12-06",
+      "date": "2026-12-07",
       "from_feed": true
     },
     {
       "source": "Punto Informatico",
-      "title": "Google rilascia la prima beta di Android 18",
-      "url": "https://www.punto-informatico.it/google-rilascia-prima-beta-android-18/",
-      "image": "https://www.punto-informatico.it/app/uploads/2026/12/Android-18.jpg",
-      "date": "2026-12-06",
+      "title": "Proton Mail: arriva la crittografia post-quantistica per gli account gratuiti",
+      "url": "https://www.punto-informatico.it/proton-mail-crittografia-post-quantistica-account-gratuiti/",
+      "image": "https://www.punto-informatico.it/app/uploads/2026/12/proton-mail-post-protezione-post-quantistica.jpg",
+      "date": "2026-12-07",
       "from_feed": true
     }
   ]
