@@ -108,7 +108,19 @@ def community_word_count(row):
    fragments.append(block)
   elif isinstance(block,dict):
    fragments.append(str(block.get("text") or block.get("content") or ""))
- text=plain(" ".join(fragments))
+ text="\n".join(fragments)
+ lines=[line.strip() for line in text.splitlines()]
+ while lines:
+  tail=lines[-1]
+  if not tail:
+   lines.pop();continue
+  if (re.fullmatch(r"(?:#\\w+(?:[.-]\\w+)*)(?:\\s+#\\w+(?:[.-]\\w+)*)*",tail) or
+      (tail.casefold().startswith(("subscribe","iscriviti")) and
+       "zazoomtek.it" in tail.casefold())):
+   lines.pop();continue
+  break
+ text=plain("\n".join(lines))
+ text=re.sub(r"https?://\\S+"," ",text)
  return len(re.findall(r"[A-Za-zÀ-ÖØ-öø-ÿ0-9]+(?:['’_-][A-Za-zÀ-ÖØ-öø-ÿ0-9]+)*",text))
 
 def is_community_row(row):
