@@ -5,7 +5,7 @@ from pathlib import Path
 from xml.etree import ElementTree as ET
 from urllib.parse import urlparse
 import json,re
-from seo import DOMAIN,metadata,full_image,keywords,description
+from seo import DOMAIN,metadata,full_image,keywords,description,is_short_community
 from article_routes import build_article_url, CATEGORY_PREFIX, is_v2, normalize_public_path
 from editorial_scope import imported_ids, is_release_critical
 
@@ -69,6 +69,12 @@ def check_seo(root,rows,groups,preview):
  v2_article_urls={
   DOMAIN+normalize_public_path(build_article_url(row))
   for row in rows if is_v2(row) and not row.get("legacy_path")
+  and not is_short_community(row) and not row.get("is_excerpt")
+ }
+ short_community_urls={
+  DOMAIN+normalize_public_path(build_article_url(row))
+  for row in rows if is_v2(row) and not row.get("legacy_path")
+  and is_short_community(row)
  }
  legacy_article_urls={
   DOMAIN+build_article_url(row)
@@ -174,11 +180,16 @@ def check_seo(root,rows,groups,preview):
    page_issue(page,(page.name,"OG canonical mismatch"))
   canonicals=[x.get("href") for x in parser.links if x.get("rel")=="canonical"]
   if canonicals!=[expected]:page_issue(page,(page.name,"canonical missing or duplicates"))
+  listing_page=bool(re.fullmatch(
+   r"/(?:news|recensioni|guide|speciali|extra|news-tech|news-gaming|recensioni-tech|recensioni-gaming)"
+   r"(?:-page-\d+|-archivio(?:-page-\d+)?)",path))
   if path.startswith("/notizia-web-"):
    if expected in urls:page_issue(page,(page.name,"Thin external-link gateway included in sitemap"))
    if "noindex" not in parser.meta.get("robots",""):
     page_issue(page,(page.name,"External gateway must be noindex"))
-  elif expected not in urls and path not in {urlparse(x).path for x in legacy_article_urls}:
+  elif (expected not in urls and expected not in short_community_urls
+        and not listing_page
+        and path not in {urlparse(x).path for x in legacy_article_urls}):
    page_issue(page,(page.name,"missing sitemap URL"))
   if not parser.ld or any("invalid" in x for x in parser.ld):
    page_issue(page,(page.name,"missing/invalid structured data"))
@@ -212,6 +223,15 @@ def check_seo(root,rows,groups,preview):
    continue
   parser=MetaParser()
   parser.feed(p.read_text(encoding="utf-8"))
+  if is_short_community(row):
+   if is_v2(row) and not row.get("legacy_path"):
+    article_url=DOMAIN+normalize_public_path(build_article_url(row))
+    if article_url in url_set:
+     article_issue="Short Community post incorrectly included in sitemap"
+     (bad if critical else warnings).append((p.as_posix(),article_issue))
+   if not preview and parser.meta.get("robots","").replace(" ","").lower()!="noindex,follow":
+    article_issue="Short Community post must use noindex,follow"
+    (bad if critical else warnings).append((p.as_posix(),article_issue))
   # JSON-LD may be a single node or an @graph. Flatten graph nodes
   # while retaining nested Product.review for the Product rich-result audit.
   nodes=[]

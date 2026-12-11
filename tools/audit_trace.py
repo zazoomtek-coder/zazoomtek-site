@@ -7,6 +7,7 @@ from xml.etree import ElementTree as ET
 import json
 import re
 from article_routes import build_article_url
+from seo import is_short_community
 from editorial_scope import imported_ids, is_release_critical
 
 
@@ -115,7 +116,7 @@ def run(project_root, output_root, rows, events):
                     record_issue(label + ": generated row missing from final article set", source_critical or (row is not None and is_release_critical(row, strict_ids)))
                 if not page.is_file():
                     record_issue(label + ": HTML file missing: " + str(page.name), source_critical or (row is not None and is_release_critical(row, strict_ids)))
-                if url not in sitemap_urls:
+                if url not in sitemap_urls and not (row is not None and is_short_community(row)):
                     record_issue(label + ": canonical URL missing from sitemap: " + url, source_critical or (row is not None and is_release_critical(row, strict_ids)))
                 if page.is_file():
                     parser = CanonicalReader()
@@ -131,7 +132,7 @@ def run(project_root, output_root, rows, events):
                 path = build_article_url(canonical_row)
                 url = domain + path
                 page = output_root / (path.lstrip("/") + ".html")
-                if not page.is_file() or url not in sitemap_urls:
+                if not page.is_file() or (url not in sitemap_urls and not is_short_community(canonical_row)):
                     record_issue(label + ": canonical-ID match has no generated HTML/sitemap destination: " + url, source_critical or is_release_critical(canonical_row, strict_ids))
                 if page.is_file():
                     parser = CanonicalReader()
@@ -151,7 +152,7 @@ def run(project_root, output_root, rows, events):
                 slug = str(canonical_row.get("slug") or "") if canonical_row else target
                 path = build_article_url(canonical_row) if canonical_row else "/" + slug
                 url = domain + path
-                if slug not in rows_by_slug or url not in sitemap_urls:
+                if slug not in rows_by_slug or (url not in sitemap_urls and not (canonical_row is not None and is_short_community(canonical_row))):
                     record_issue(label + ": duplicate-source target is not a sitemap article: " + url, source_critical or (canonical_row is not None and is_release_critical(canonical_row, strict_ids)))
                 status_counts["merged_duplicate"] += 1
                 lines.append(f"MERGED DUPLICATE | {label} | canonical_target={url} | reason={reason}")
@@ -162,7 +163,7 @@ def run(project_root, output_root, rows, events):
                     target_url = "UNRESOLVED"
                 else:
                     target_url = domain + build_article_url(target_row)
-                    if target_url not in sitemap_urls:
+                    if target_url not in sitemap_urls and not is_short_community(target_row):
                         record_issue(label + ": historical alias target missing from sitemap: " + target_url, source_critical)
                 status_counts["merged_alias"] += 1
                 lines.append(f"MERGED ALIAS | {label} | canonical_target={target_url} | reason={reason}")
@@ -186,19 +187,16 @@ def run(project_root, output_root, rows, events):
         critical = is_release_critical(row, strict_ids)
         if not slug or not page.is_file():
             record_issue("Final article has no physical HTML file: " + slug, critical)
-        if url not in sitemap_urls:
+        if url not in sitemap_urls and not is_short_community(row):
             record_issue("Final article is absent from sitemap.xml: " + url, critical)
 
-    # All generated archive and pagination routes must be discoverable in the sitemap.
+    # Only the main section landing pages belong in the editorial sitemap;
+    # pagination and historical archive pages remain reachable through internal links.
     archive_prefixes = (
         "news", "news-tech", "news-gaming", "recensioni", "recensioni-tech",
         "recensioni-gaming", "guide", "speciali", "extra"
     )
-    archive_pages = [p for p in output_root.glob("*.html")
-                     if p.stem in archive_prefixes or any(
-                         p.stem.startswith(prefix + "-page-") or
-                         p.stem.startswith(prefix + "-archivio")
-                         for prefix in archive_prefixes)]
+    archive_pages = [p for p in output_root.glob("*.html") if p.stem in archive_prefixes]
     for page in archive_pages:
         url = domain + ("/" + page.stem)
         if url not in sitemap_urls:
