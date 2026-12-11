@@ -199,7 +199,9 @@ def check_seo(root,rows,groups,preview):
    page_issue(page,(page.name,"Googlebot is blocked on a sitemap URL"))
   if not preview and expected in urls and "noindex" in parser.meta.get("robots","").lower():
    page_issue(page,(page.name,"Sitemap URL is noindex"))
-  if not preview and not path.startswith("/notizia-web-") and "max-image-preview:large" not in parser.meta.get("robots",""):
+  if (not preview and "noindex" not in parser.meta.get("robots","").lower()
+      and not path.startswith("/notizia-web-")
+      and "max-image-preview:large" not in parser.meta.get("robots","")):
    page_issue(page,(page.name,"Production discover image preview missing"))
   count+=1
  for category in ("recensioni","news","speciali","guide","extra"):
