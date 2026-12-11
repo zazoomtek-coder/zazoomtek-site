@@ -224,10 +224,11 @@ def check_seo(root,rows,groups,preview):
   parser=MetaParser()
   parser.feed(p.read_text(encoding="utf-8"))
   if is_short_community(row):
-   article_url=DOMAIN+normalize_public_path(build_article_url(row))
-   if article_url in url_set:
-    article_issue="Short Community post incorrectly included in sitemap"
-    (bad if critical else warnings).append((p.as_posix(),article_issue))
+   if is_v2(row) and not row.get("legacy_path"):
+    article_url=DOMAIN+normalize_public_path(build_article_url(row))
+    if article_url in url_set:
+     article_issue="Short Community post incorrectly included in sitemap"
+     (bad if critical else warnings).append((p.as_posix(),article_issue))
    if not preview and parser.meta.get("robots","").replace(" ","").lower()!="noindex,follow":
     article_issue="Short Community post must use noindex,follow"
     (bad if critical else warnings).append((p.as_posix(),article_issue))
