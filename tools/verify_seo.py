@@ -184,7 +184,11 @@ def check_seo(root,rows,groups,preview):
    if expected in urls:page_issue(page,(page.name,"Thin external-link gateway included in sitemap"))
    if "noindex" not in parser.meta.get("robots",""):
     page_issue(page,(page.name,"External gateway must be noindex"))
+  listing_page=bool(re.fullmatch(
+   r"/(?:news|recensioni|guide|speciali|extra|news-tech|news-gaming|recensioni-tech|recensioni-gaming)"
+   r"(?:-page-\\d+|-archivio(?:-page-\\d+)?)",path))
   elif (expected not in urls and expected not in short_community_urls
+        and not listing_page
         and path not in {urlparse(x).path for x in legacy_article_urls}):
    page_issue(page,(page.name,"missing sitemap URL"))
   if not parser.ld or any("invalid" in x for x in parser.ld):
