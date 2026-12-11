@@ -315,7 +315,7 @@ def write_indexing(output,rows,groups,page_size,preview):
  for row in sorted(rows,key=lambda r:str(r.get("published_at") or r.get("date") or ""),reverse=True):
   if (not is_v2(row) or row.get("legacy_path")
       or row.get("category") not in ("news-tech","news-gaming")
-      or row.get("is_excerpt")):continue
+      or row.get("is_excerpt") or is_short_community(row)):continue
   path=normalize_public_path(article_path(row))
   if path not in found:raise AssertionError("News sitemap URL missing from main sitemap: "+path)
   if path in seen_news:raise AssertionError("Duplicate canonical news URL: "+path)
