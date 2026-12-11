@@ -114,15 +114,14 @@ def community_word_count(row):
   tail=lines[-1]
   if not tail:
    lines.pop();continue
-  if (re.fullmatch(r"(?:#\\w+(?:[.-]\\w+)*)(?:\\s+#\\w+(?:[.-]\\w+)*)*",tail) or
+  if (re.fullmatch(r"(?:#\w+(?:[.-]\w+)*)(?:\s+#\w+(?:[.-]\w+)*)*",tail) or
       (tail.casefold().startswith(("subscribe","iscriviti")) and
        "zazoomtek.it" in tail.casefold())):
    lines.pop();continue
   break
  text=plain("\n".join(lines))
- text=re.sub(r"https?://\\S+"," ",text)
+ text=re.sub(r"https?://\S+"," ",text)
  return len(re.findall(r"[A-Za-zÀ-ÖØ-öø-ÿ0-9]+(?:['’_-][A-Za-zÀ-ÖØ-öø-ÿ0-9]+)*",text))
-
 def is_community_row(row):
  return (str(row.get("source") or "") in
          ("youtube-community","community-archive-full","archived-community-excerpt") or
