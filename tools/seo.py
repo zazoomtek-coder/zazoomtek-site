@@ -99,6 +99,27 @@ def canonical(path):
  if path!="/" and path.endswith(".html"):path=path[:-5]
  return DOMAIN+path
 
+def community_word_count(row):
+ body=row.get("body") or []
+ if isinstance(body,str):body=[body]
+ fragments=[]
+ for block in body:
+  if isinstance(block,str):
+   fragments.append(block)
+  elif isinstance(block,dict):
+   fragments.append(str(block.get("text") or block.get("content") or ""))
+ text=plain(" ".join(fragments))
+ return len(re.findall(r"[A-Za-zÀ-ÖØ-öø-ÿ0-9]+(?:['’_-][A-Za-zÀ-ÖØ-öø-ÿ0-9]+)*",text))
+
+def is_community_row(row):
+ return (str(row.get("source") or "") in
+         ("youtube-community","community-archive-full","archived-community-excerpt") or
+         str(row.get("slug") or "").startswith("community-"))
+
+def is_short_community(row):
+ return bool(row and is_community_row(row) and community_word_count(row)<250)
+
+
 def article_path(row):
  return build_article_url(row)
 def full_image(value):
@@ -177,7 +198,7 @@ def metadata(title,path="/",row=None,preview=True,summary=None):
  desc=description(row) if row else (summary or DESC)
  image=full_image(row.get("image")) if row else ""
  robot=("noindex,nofollow" if preview or path=="/404" else
-       "noindex,follow" if path.startswith("/notizia-web-") else
+       "noindex,follow" if is_short_community(row) or path.startswith("/notizia-web-") else
        "index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1")
  output=['<title>'+esc(head)+'</title>',
   '<meta name="description" content="'+esc(desc,quote=True)+'">',
@@ -230,20 +251,20 @@ def write_indexing(output,rows,groups,page_size,preview):
  def old_enough(row):
   try:return date.fromisoformat(str(row.get("published_at") or row.get("date") or "")[:10])<cutoff
   except ValueError:return False
- for key,cats in groups.items():
+ # Keep the main section landing pages, but leave paginated and historical
+ # archive listings out of the editorial sitemap.
+ for key in groups:
   add("/"+key)
-  if key!="video":
-   recent=sum(r.get("category") in cats and not old_enough(r) for r in rows)
-   historical=sum(r.get("category") in cats and old_enough(r) for r in rows)
-   for n in range(2,max(1,ceil(recent/page_size))+1):add("/"+key+"-page-"+str(n))
-   add("/"+key+"-archivio")
-   for n in range(2,max(1,ceil(historical/page_size))+1):add("/"+key+"-archivio-page-"+str(n))
  for page in ("notizie-web","privacy-policy","cookie-policy","disclaimer","note-legali","chi-siamo","contatti"):add("/"+page)
  # Only immutable v2 article routes belong in the public sitemap. Historical
  # root-level and Community permalinks remain reachable but are not indexed here.
  canonical_article_paths=set()
  for row in rows:
-  if not is_v2(row) or row.get("legacy_path"):
+  if not is_v2(row) or row.get("legacy_path") or row.get("is_excerpt"):
+   continue
+  # Short YouTube Community posts remain reachable, but are not sitemap
+  # candidates until they contain at least 250 words of editorial text.
+  if is_short_community(row):
    continue
   path=normalize_public_path(article_path(row))
   if row.get("public_path") != path:
