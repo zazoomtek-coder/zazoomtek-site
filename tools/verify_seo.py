@@ -223,8 +223,8 @@ def check_seo(root,rows,groups,preview):
    continue
   parser=MetaParser()
   parser.feed(p.read_text(encoding="utf-8"))
-  article_url=DOMAIN+normalize_public_path(build_article_url(row))
   if is_short_community(row):
+   article_url=DOMAIN+normalize_public_path(build_article_url(row))
    if article_url in url_set:
     article_issue="Short Community post incorrectly included in sitemap"
     (bad if critical else warnings).append((p.as_posix(),article_issue))
