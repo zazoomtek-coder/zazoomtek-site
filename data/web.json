@@ -3,49 +3,49 @@
   "items": [
     {
       "source": "HDblog",
-      "title": "Hackintosh, ultima frontiera: Raspberry Pi 5 esegue macOS 27",
-      "url": "https://www.hdblog.it/apple/articoli/n680145/macos-27-raspberry-pi-5-progetto-github/",
-      "image": "https://hd2.tudocdn.net/1306536?w=660",
+      "title": "Arc Browser al capolinea dal 22 dicembre: cosa succede su Windows, Mac, iOS e Android",
+      "url": "https://www.hdblog.it/android/articoli/n680159/arc-browser-chiude-22-dicembre-mac-windows-android/",
+      "image": "https://hd2.tudocdn.net/1391851?w=660",
       "date": "2026-12-14",
       "from_feed": true
     },
     {
       "source": "SmartWorld",
-      "title": "Natale con HONOR: sconti fino a 500€ e tanti regali acquistando smartphone, tablet e smartwatch",
-      "url": "https://www.smartworld.it/news/honor-natale-2026-sconti.html",
-      "image": "https://www.smartworld.it/images/2026/12/11/honor-natale-2026-orig.jpeg",
+      "title": "Recensione DJI Power Auro 2000 Elite: la power station diventa \"compatta\" e \"leggera\"",
+      "url": "https://www.smartworld.it/recensioni/dji-power-auro-2000-elite",
+      "image": "https://www.smartworld.it/images/2026/12/14/dji-power-auro-2000-elite-def-01-orig.jpg",
       "date": "2026-12-14",
       "from_feed": true
     },
     {
       "source": "DDay.it",
-      "title": "GPT-6.3 Astra capisce cosa si scrive senza vedere tastiera o foglio",
-      "url": "https://www.dday.it/news/48/gpt-6-3-astra-capisce-cosa-si-scrive-senza-vedere-tastiera-o-foglio",
+      "title": "Amazon porta il suo tablet sotto i 114 euro: Google Play e Alexa+ sono inclusi",
+      "url": "https://www.dday.it/redazione/59852/amazon-porta-il-suo-tablet-sotto-i-114-euro-google-play-e-alexa-sono-inclusi",
       "image": "",
       "date": "2026-12-14",
       "from_feed": true
     },
     {
       "source": "Tom's Hardware",
-      "title": "Una sola RTX 3090 per 4 VM: ecco come fa Open-IOV-RS",
-      "url": "https://www.tomshw.it/hardware/open-iov-rs-divide-una-nvidia-geforce-rtx-3090-tra-4-vm",
-      "image": "https://cdn.tomshw.it/storage/media/2026/12/129760/news-flash-2471087.png",
+      "title": "iPhone, in India è guerra tra Tata e Foxconn a colpi di aumenti",
+      "url": "https://www.tomshw.it/smartphone/almeno-il-40-di-staff-e-tecnici-tata-in-india-lavorava-per-foxconn",
+      "image": "https://cdn.tomshw.it/storage/media/2026/12/129876/almeno-il-40-di-staff-e-tecnici-tata-in-india-lavorava-per-foxconn.png",
       "date": "2026-12-14",
       "from_feed": true
     },
     {
       "source": "Hardware Upgrade",
-      "title": "È andata peggio del previsto. GitHub chiude l'indagine sull'attacco di maggio",
-      "url": "https://www.hwupgrade.it/news/sicurezza-software/andata-peggio-del-previsto-github-chiude-l-indagine-sull-attacco-di-maggio_163465.html",
+      "title": "TV 4K in offerta a prezzi super: TCL da 50 e 55 pollici e Haier Mini LED con DAZN gratis a partire da 279,90 euro",
+      "url": "https://www.hwupgrade.it/news/audio-video/tv-4k-in-offerta-a-prezzi-super-tcl-da-50-e-55-pollici-e-haier-mini-led-con-dazn-gratis-a-partire-da-279-90-euro_163479.html",
       "image": "",
       "date": "2026-12-14",
       "from_feed": true
     },
     {
       "source": "Punto Informatico",
-      "title": "WhatsApp testa il filtro anti-chiamate moleste: come funziona",
-      "url": "https://www.punto-informatico.it/whatsapp-filtro-anti-chiamate-moleste-come-funziona/",
-      "image": "https://www.punto-informatico.it/app/uploads/2026/12/call-screening-whatsapp.jpg",
+      "title": "Chat Control 2.0: nessun accordo tra Consiglio e Parlamento UE",
+      "url": "https://www.punto-informatico.it/chat-control-2-nessun-accordo-consiglio-parlamento-ue/",
+      "image": "https://www.punto-informatico.it/app/uploads/2026/12/Chat-Control-2.0.jpg",
       "date": "2026-12-14",
       "from_feed": true
     }
