@@ -2,6 +2,180 @@
   "source": "YouTube Community import - recupero verificato del 19/11/2026",
   "posts": [
     {
+      "id": "UgkxWd2WLbIfWaciHPEOBq8ddJ-8Mqw8L3mD",
+      "text": "NEWS TECH: Veeam, l'esfiltrazione dei dati diventa una nuova arma per le estorsioni informatiche\n\nData exfiltration is becoming a preferred tactic for cybercriminals, replacing traditional ransomware encryption. Unstructured business data and automated AI agents are creating new security challenges. Veeam highlights data visibility, traceability and targeted recovery as essential tools for resilience.\n\nIl panorama della cybersecurity sta cambiando e, secondo l'analisi di Andre Troskie, EMEA Field CISO di Veeam Software, una delle minacce più rilevanti per le organizzazioni è oggi rappresentata dall'esfiltrazione dei dati. I criminali informatici stanno progressivamente privilegiando il furto delle informazioni rispetto alla cifratura dei sistemi, utilizzando i dati sottratti come strumento di pressione economica, legale e reputazionale. Un'evoluzione che rende fondamentale conoscere, controllare e proteggere le informazioni aziendali.\n\nL'ESFILTRAZIONE DIVENTA UNA LEVA DI ESTORSIONE\nNell'ultimo trimestre, l'esfiltrazione dei dati è stata rilevata nel 71% degli attacchi, risultando tra le tattiche più frequentemente osservate insieme al movimento laterale. Gli aggressori sfruttano credenziali compromesse e tecniche di ingegneria sociale per entrare negli ambienti IT, muoversi tra i sistemi e raccogliere informazioni da utilizzare per ricattare le vittime. La minaccia non riguarda soltanto l'interruzione dei servizi: la possibile divulgazione di documenti e dati riservati può provocare conseguenze normative e danni reputazionali. Secondo Veeam, quasi l'80% degli episodi di sola esfiltrazione registrati nell'ultimo trimestre si è concluso senza il pagamento di un riscatto, ma il fenomeno evidenzia un cambiamento più ampio nelle strategie criminali.\n\nDATI NON STRUTTURATI E IDENTITÀ AI\nUna parte importante del problema riguarda le informazioni non strutturate, come file, conversazioni e documenti, che rappresentano in media il 90% dei dati aziendali. Spesso si accumulano senza una supervisione adeguata e possono diventare un'enorme superficie di attacco. La diffusione degli agenti automatizzati complica ulteriormente la situazione: secondo i dati citati da Veeam, le identità non umane superano quelle dei dipendenti con un rapporto di 109 a 1 e il 97% degli agenti automatizzati dispone di privilegi eccessivi. Anche la Shadow AI contribuisce a rendere più difficile sapere quali informazioni vengano consultate e modificate all'interno delle organizzazioni.\n\nIL CYBER RESILIENCE ACT E LA TRACCIABILITÀ\nIl Cyber Resilience Act europeo introduce nuovi obblighi di segnalazione degli incidenti per i produttori di software e hardware, rendendo ancora più importante disporre di informazioni precise su quanto accade nei sistemi. L'analisi di Veeam richiama una finestra di 24 ore per la prima notifica: senza registri di audit aggiornati e strumenti capaci di ricostruire la provenienza e l'utilizzo dei dati, individuare rapidamente le informazioni coinvolte in una violazione può diventare estremamente complicato. I tradizionali controlli statici e le difese concentrate esclusivamente sul perimetro non sono più sufficienti in ambienti dove identità e agenti automatizzati cambiano continuamente.\n\nRECUPERO MIRATO E FIDUCIA NEI DATI\nPer ridurre l'impatto degli attacchi, Veeam propone un approccio basato su visibilità granulare, tracciabilità e capacità di ripristino mirato. In caso di compromissione, il rollback a livello di singolo record permetterebbe di isolare e recuperare le risorse coinvolte senza dover ripristinare interi sistemi e rischiare di compromettere anche i dati integri. La fiducia nei dati, o data trust, diventa quindi un elemento centrale della resilienza aziendale: conoscere quali informazioni esistono, dove si trovano, chi o cosa può modificarle e come recuperarle permette di affrontare sia le estorsioni sia gli obblighi di conformità normativa.\n\nDOMANDA PER LA COMMUNITY\nSecondo voi, le aziende sono davvero pronte a proteggere i propri dati nell'era dell'intelligenza artificiale e degli agenti automatizzati?\nRispondi sul canale Youtube!\n\nSe ti piacciono tecnologia, gaming, unboxing e recensioni, segui ZazoomTek.\n\nSubscribe 🌐 zazoomtek.it ▶️ YouTube: @ZazoomTek ❤️ Patreon: ZazoomTek 🎵 TikTok: @zazoomtek 💬 WhatsApp: ZazoomTek",
+      "when": "1 ora fa",
+      "image": "https://yt3.ggpht.com/1DD5qrXVAI50zl3Z9UY8vjtgax56_ngfvv6mWYFlgpdEn-ms6VtcY1YcDEjbp_SPDWH6kwZVPBmw=s1269-c-fcrop64=1,6f050000ff46ffff-rw-nd-v1",
+      "images": [
+        {
+          "src": "https://yt3.ggpht.com/1DD5qrXVAI50zl3Z9UY8vjtgax56_ngfvv6mWYFlgpdEn-ms6VtcY1YcDEjbp_SPDWH6kwZVPBmw=s2252-rw-nd-v1",
+          "caption": ""
+        }
+      ],
+      "url": "https://www.youtube.com/post/UgkxWd2WLbIfWaciHPEOBq8ddJ-8Mqw8L3mD",
+      "verified_detail": true,
+      "text_complete": true,
+      "text_source": "youtube-post-detail",
+      "title": "Veeam, l'esfiltrazione dei dati diventa una nuova arma per le estorsioni informatiche",
+      "type": "news",
+      "date": "2026-12-16",
+      "published_at": "2026-12-16T11:30:53+00:00",
+      "rank": 0,
+      "channel_id": "UCJs0ZT10hUiPRD0UZtUpI1Q",
+      "topic": "tech",
+      "category": "news-tech",
+      "author": "Gimmi",
+      "route_version": 2,
+      "public_slug": "news-tech-veeam-l-esfiltrazione-dati-diventa-arma-estorsioni-informa",
+      "public_path": "/news/news-tech-veeam-l-esfiltrazione-dati-diventa-arma-estorsioni-informa",
+      "seo_pending": true
+    },
+    {
+      "id": "UgkxXXvdqdNNHqu50aFIaFW_RL6O7EKD6CFi",
+      "text": "NEWS TECH: Sony Crystal LED UNIFY, il display LED da 135 pollici entra nell'ecosistema Crestron\n\nSony's 135-inch Crystal LED UNIFY display is now integrated into the Crestron ecosystem. Native Crestron Connected control and preinstalled XiO Cloud simplify installation and remote management. The solution targets corporate environments, meeting rooms and university campuses.\n\nSony annuncia l'integrazione ufficiale di Crystal LED UNIFY nell'ecosistema Crestron, un passo importante per portare i display LED professionali di grande formato all'interno delle infrastrutture aziendali già standardizzate. La soluzione da 135 pollici combina la tecnologia dvLED all-in-one di Sony con gli strumenti di controllo e gestione centralizzata Crestron, semplificando il lavoro di responsabili IT e system integrator.\n\nINTEGRAZIONE NATIVA CON CRESTRON\nCrystal LED UNIFY supporta il controllo Crestron Connected e la piattaforma di gestione Crestron XiO Cloud. Questa integrazione permette di inserire il display nei normali ambienti di programmazione Crestron, gestendolo con procedure familiari e coerenti con quelle utilizzate per i display professionali BRAVIA. L'obiettivo è superare la separazione tra i sistemi di controllo dei videowall dvLED e quelli dei tradizionali schermi professionali, rendendo più semplice l'amministrazione delle installazioni di grandi dimensioni.\n\nINSTALLAZIONE E GESTIONE CLOUD\nCrestron XiO Cloud è già preinstallato nella schermata iniziale di Crystal LED UNIFY. Il display può quindi essere configurato e collegato alla piattaforma cloud fin dal primo avvio, senza dover installare software aggiuntivo o compilare manualmente i driver. La gestione centralizzata consente ai team AV e IT di amministrare i dispositivi da remoto, con un approccio pensato per le esigenze di sicurezza e controllo delle organizzazioni.\n\nTECNOLOGIA E AMBIENTI PROFESSIONALI\nIl display integra un'architettura System-on-Chip dedicata e un'interfaccia utente progettata per offrire un'esperienza coerente con quella degli schermi professionali Sony BRAVIA. Il formato da 135 pollici e la tecnologia LED a visione diretta lo rendono adatto a sale riunioni, presentazioni aziendali, strutture universitarie e campus, dove sono richieste immagini di grande formato e una gestione affidabile delle infrastrutture audiovisive.\n\nUNA COLLABORAZIONE PER GLI INTEGRATORI\nL'integrazione con Crestron punta a rendere Crystal LED UNIFY una soluzione più semplice da implementare nei progetti professionali già basati sull'ecosistema del produttore statunitense. Sony e Crestron sottolineano l'importanza di unire qualità visiva, standardizzazione operativa e amministrazione centralizzata, offrendo agli integratori un sistema pensato per installazioni aziendali e istituzionali.\n\nDOMANDA PER LA COMMUNITY\nSecondo voi, nei moderni ambienti di lavoro i grandi display LED da 135 pollici diventeranno sempre più importanti per riunioni, presentazioni e collaborazione?\nRispondi sul canale Youtube!\n\nSe ti piacciono tecnologia, gaming, unboxing e recensioni, segui ZazoomTek.\n\nSubscribe 🌐 zazoomtek.it ▶️ YouTube: @ZazoomTek ❤️ Patreon: ZazoomTek 🎵 TikTok: @zazoomtek 💬 WhatsApp: ZazoomTek",
+      "when": "1 ora fa",
+      "image": "https://yt3.ggpht.com/OhUOu4LDBJK3xPUjuk-bCb-2_oumypQJIwmW281oHu8w9_Y8AWaJQdrD6LZriTb1aQPSyMLfaepwqVU=s1004-c-fcrop64=1,5e290000ee26ffff-rw-nd-v1",
+      "images": [
+        {
+          "src": "https://yt3.ggpht.com/OhUOu4LDBJK3xPUjuk-bCb-2_oumypQJIwmW281oHu8w9_Y8AWaJQdrD6LZriTb1aQPSyMLfaepwqVU=s1785-rw-nd-v1",
+          "caption": ""
+        }
+      ],
+      "url": "https://www.youtube.com/post/UgkxXXvdqdNNHqu50aFIaFW_RL6O7EKD6CFi",
+      "verified_detail": true,
+      "text_complete": true,
+      "text_source": "youtube-post-detail",
+      "title": "Sony Crystal LED UNIFY, il display LED da 135 pollici entra nell'ecosistema Crestron",
+      "type": "news",
+      "date": "2026-12-16",
+      "published_at": "2026-12-16T11:30:53+00:00",
+      "rank": 1,
+      "channel_id": "UCJs0ZT10hUiPRD0UZtUpI1Q",
+      "topic": "tech",
+      "category": "news-tech",
+      "author": "Gimmi",
+      "route_version": 2,
+      "public_slug": "news-tech-sony-crystal-led-unify-display-led-135-pollici-entra-nell",
+      "public_path": "/news/news-tech-sony-crystal-led-unify-display-led-135-pollici-entra-nell",
+      "seo_pending": true
+    },
+    {
+      "id": "UgkxO9fjgOLA-idOIafHCp5c2_5hdyCc1VpA",
+      "text": "NEWS GAMING: Halo: Campaign Evolved, Firefight torna con il nuovo aggiornamento invernale gratuito\n\nPer vedere il trailer: @Xbox\n\nFirefight returns to Halo: Campaign Evolved with a free Winter Update. Team up with up to four Spartans across nine modes and ten maps inspired by the original campaign. The update also brings new features, challenges, customization rewards and achievements.\n\nGli Spartan tornano a combattere in Firefight, l'amata modalità cooperativa di sopravvivenza della serie Halo, ora disponibile in Halo: Campaign Evolved grazie a un aggiornamento invernale gratuito. I giocatori possono affrontare ondate di nemici Covenant e Flood, collaborare con altri Spartan e cercare di resistere negli scenari ispirati alla campagna originale.\n\nNOVE MODALITÀ E DIECI MAPPE\nL'aggiornamento introduce nove varianti di Firefight e dieci nuove mappe ambientate negli scenari più riconoscibili di Alpha Halo. Oltre alla modalità classica a ondate, arrivano Firefight Unlimited, per affrontare una sfida senza fine, Fiestafight, Gruntpocalypse e Rocketfight, insieme ad altre varianti arcade. Tra le minacce ci sono anche nuove tipologie di nemici, compreso un Elite infettato dai Flood che combatte con una Spada Energetica.\n\nCOOPERAZIONE E CROSS-PLAY\nÈ possibile giocare online con un massimo di quattro Spartan, utilizzare il matchmaking per trovare altri compagni oppure affrontare la modalità in split-screen con due giocatori su console. Il cross-play collega Xbox Series X|S, Xbox su PC, Steam e PlayStation 5. Arrivano anche nuove possibilità di comunicazione per segnalare ai compagni nemici, armi e scorciatoie, mentre il completamento delle sfide Firefight permette di sbloccare nuove personalizzazioni per armature e armi.\n\nLE ALTRE NOVITÀ DELL'AGGIORNAMENTO\nIl Winter Update non si limita a Firefight. Sono state introdotte anche la modalità Cinema, che permette di rivedere le partite, e il sistema Campaign Scoring, dedicato al punteggio e alle prestazioni nella campagna. Completano il pacchetto 57 nuovi achievement tra Firefight e Campagna, oltre a diversi miglioramenti generali pensati per arricchire l'esperienza.\n\nAGGIORNAMENTO GRATUITO DISPONIBILE\nIl Winter Update Firefight è disponibile gratuitamente per tutti i possessori di Halo: Campaign Evolved. Un'occasione per tornare su Alpha Halo, affrontare nuove sfide insieme agli amici e mettere alla prova la propria squadra contro ondate sempre più pericolose.\n\nDOMANDA PER LA COMMUNITY\nQuale modalità di Firefight provereste per prima: la classica sopravvivenza a ondate, Firefight Unlimited o una delle varianti più caotiche come Rocketfight e Gruntpocalypse?\nRispondi sul canale Youtube!\n\nSe ti piacciono tecnologia, gaming, unboxing e recensioni, segui ZazoomTek.\n\nSubscribe 🌐 zazoomtek.it ▶️ YouTube: @ZazoomTek ❤️ Patreon: ZazoomTek 🎵 TikTok: @zazoomtek 💬 WhatsApp: ZazoomTek",
+      "when": "1 ora fa",
+      "image": "https://yt3.ggpht.com/fuVAj2-dez9-3QMFAXXWrlORlFAQ7VK_9-KXJuC-Y5N92hVwcMRDSLEH27tFIDrJqX3pFLa4Sxiy8Es=s502-c-fcrop64=1,373b0000c8c4ffff-rw-nd-v1",
+      "images": [
+        {
+          "src": "https://yt3.ggpht.com/fuVAj2-dez9-3QMFAXXWrlORlFAQ7VK_9-KXJuC-Y5N92hVwcMRDSLEH27tFIDrJqX3pFLa4Sxiy8Es=s883-rw-nd-v1",
+          "caption": ""
+        }
+      ],
+      "url": "https://www.youtube.com/post/UgkxO9fjgOLA-idOIafHCp5c2_5hdyCc1VpA",
+      "verified_detail": true,
+      "text_complete": true,
+      "text_source": "youtube-post-detail",
+      "title": "Halo: Campaign Evolved, Firefight torna con il nuovo aggiornamento invernale gratuito",
+      "type": "news",
+      "date": "2026-12-16",
+      "published_at": "2026-12-16T11:30:53+00:00",
+      "rank": 2,
+      "channel_id": "UCJs0ZT10hUiPRD0UZtUpI1Q",
+      "topic": "gaming",
+      "category": "news-gaming",
+      "author": "Gimmi",
+      "route_version": 2,
+      "public_slug": "news-gaming-halo-campaign-evolved-firefight-torna-aggiornamento-inve",
+      "public_path": "/news/news-gaming-halo-campaign-evolved-firefight-torna-aggiornamento-inve",
+      "seo_pending": true
+    },
+    {
+      "id": "UgkxfgoJN6IvPYyB1xjmZcAWbxra5w9161Ku",
+      "text": "NEWS GAMING: Into the Dead: Our Darkest Days, la versione 1.0 arriva il 10 marzo 2027\n\nPer vedere il trailer: @PikPokGames\n\nInto the Dead: Our Darkest Days will leave Early Access and launch its full version on March 10, 2027. Set in 1980s Texas during a zombie outbreak, the game challenges players to lead survivors through a dangerous city. The release brings new content and launches across PC, consoles and GeForce NOW.\n\nPikPok ha annunciato la data di uscita definitiva di Into the Dead: Our Darkest Days, il survival ambientato durante un'apocalisse zombie che si prepara a lasciare l'Accesso Anticipato. La versione 1.0 sarà disponibile dal 10 marzo 2027 e porterà l'esperienza anche su console, con nuovi contenuti, personaggi, ambientazioni e meccaniche di gioco.\n\nSOPRAVVIVERE NELLA WALTON CITY DEGLI ANNI '80\nLa storia è ambientata in Texas, negli anni '80, durante una devastante epidemia zombie. I giocatori dovranno guidare un gruppo di sopravvissuti attraverso le rovine di Walton City, cercando risorse, costruendo equipaggiamenti e organizzando rifugi sicuri. Non basterà evitare gli infetti: bisognerà gestire le necessità dei membri del gruppo, affrontare altri sopravvissuti disperati e prendere decisioni difficili. La pressione può mettere a dura prova i rapporti tra i personaggi, che rischiano di crollare psicologicamente, litigare o perdere la vita.\n\nLA VERSIONE 1.0 PORTA NUOVI CONTENUTI\nDopo l'ingresso in Early Access su PC nell'aprile 2025 e 17 aggiornamenti principali, il gioco si prepara a un'importante espansione con il lancio definitivo. La versione 1.0 introdurrà un nuovo Escape Plan, con personaggi, luoghi e meccaniche inedite, oltre a statistiche di fine partita, nuove sequenze cinematografiche, musica aggiuntiva e altri contenuti. Gli aggiornamenti precedenti hanno già introdotto obiettivi Steam, nuovi sopravvissuti reclutabili, cani che possono unirsi ai rifugi e la modalità Custom Scenario, che permette di personalizzare le condizioni iniziali delle partite.\n\nARRIVA ANCHE SU CONSOLE\nL'uscita definitiva segnerà anche il debutto su PlayStation 5, Xbox Series X|S e Nintendo Switch 2. Il gioco sarà inoltre disponibile su Steam, Epic Games Store e GeForce NOW, ampliando notevolmente le piattaforme sulle quali affrontare la sopravvivenza a Walton City. I preordini digitali sono già aperti per PlayStation 5 e Xbox Series X|S, mentre quelli per Nintendo Switch 2 saranno disponibili prossimamente.\n\nDATA DI USCITA E PIATTAFORME\nInto the Dead: Our Darkest Days arriverà il 10 marzo 2027 su PC tramite Steam ed Epic Games Store, PlayStation 5, Xbox Series X|S, Nintendo Switch 2 e GeForce NOW. Per PikPok si tratta di un traguardo importante, che coincide con il quindicesimo anniversario del franchise Into the Dead previsto nel 2027.\n\nDOMANDA PER LA COMMUNITY\nNei survival a tema zombie preferite concentrarvi sulla gestione del rifugio e dei sopravvissuti oppure affrontare direttamente gli infetti esplorando la città?\nRispondi sul canale Youtube!\n\nSe ti piacciono tecnologia, gaming, unboxing e recensioni, segui ZazoomTek.\n\nSubscribe 🌐 zazoomtek.it ▶️ YouTube: @ZazoomTek ❤️ Patreon: ZazoomTek 🎵 TikTok: @zazoomtek 💬 WhatsApp: ZazoomTek",
+      "when": "1 ora fa",
+      "image": "https://yt3.ggpht.com/MZv7vmR2sugwW3ZFulfXjGVSxDnabmBSqubaIqirmayXq0_Mr1Gd3VmnfYexKezNy9Dnlge-W66WCw=s900-c-fcrop64=1,0d8500009d85ffff-rw-nd-v1",
+      "images": [
+        {
+          "src": "https://yt3.ggpht.com/MZv7vmR2sugwW3ZFulfXjGVSxDnabmBSqubaIqirmayXq0_Mr1Gd3VmnfYexKezNy9Dnlge-W66WCw=s1600-rw-nd-v1",
+          "caption": ""
+        }
+      ],
+      "url": "https://www.youtube.com/post/UgkxfgoJN6IvPYyB1xjmZcAWbxra5w9161Ku",
+      "verified_detail": true,
+      "text_complete": true,
+      "text_source": "youtube-post-detail",
+      "title": "Into the Dead: Our Darkest Days, la versione 1.0 arriva il 10 marzo 2027",
+      "type": "news",
+      "date": "2026-12-16",
+      "published_at": "2026-12-16T11:30:53+00:00",
+      "rank": 3,
+      "channel_id": "UCJs0ZT10hUiPRD0UZtUpI1Q",
+      "topic": "gaming",
+      "category": "news-gaming",
+      "author": "Gimmi",
+      "route_version": 2,
+      "public_slug": "news-gaming-into-dead-our-darkest-days-versione-1-0-arriva-10-marzo",
+      "public_path": "/news/news-gaming-into-dead-our-darkest-days-versione-1-0-arriva-10-marzo",
+      "seo_pending": true
+    },
+    {
+      "id": "UgkxOjC0KXADrjwGdQeqsALbnr-MnhQ-w3D6",
+      "text": "NEWS GAMING: Total War, nuovo gameplay di WARHAMMER 40,000 e aggiornamenti per la saga\n\nPer vedere lo Show & Tell: @TotalWar\n\nTotal War has revealed new gameplay from Total War: WARHAMMER 40,000 during its year-end Show & Tell livestream. The presentation also featured updates on WARHAMMER III and MEDIEVAL III. The development team shared insights into upcoming improvements, technical challenges and the future of the franchise.\n\nIl team di Total War ha concluso l'anno con una nuova diretta Show & Tell, dedicata ai progetti attualmente in sviluppo e alle novità in arrivo per la celebre serie strategica. Tra i momenti più interessanti spicca una nuova dimostrazione di gameplay di Total War: WARHAMMER 40,000, accompagnata da aggiornamenti su WARHAMMER III e MEDIEVAL III e da una sessione di domande e risposte con Roberto Geroli, direttore del comparto tecnico.\n\nTOTAL WAR: WARHAMMER 40,000\nLa presentazione ha mostrato una nuova sequenza di gioco ancora in fase di sviluppo, con uno scontro multigiocatore tra Orki e Aeldari. La partita, disputata da due membri del team, ha permesso di osservare più da vicino le battaglie e l'impostazione strategica del prossimo capitolo ambientato nell'universo di Warhammer 40,000. Un'occasione per scoprire ulteriormente il progetto attraverso immagini di gameplay ancora in lavorazione.\n\nTOTAL WAR: WARHAMMER III\nIl team ha confermato che l'aggiornamento 9.1 arriverà a febbraio 2027, introducendo diversi miglioramenti dedicati agli assedi. Tra le novità figurano la possibilità per le unità eteree di attraversare le pareti, l'aggiunta delle rampe d'assedio e nuove difese per le porte degli insediamenti. È stato inoltre anticipato che il prossimo DLC sarà un pacchetto dedicato ai personaggi.\n\nTOTAL WAR: MEDIEVAL III\nSpazio anche a MEDIEVAL III, con un aggiornamento sugli obiettivi di sviluppo e su alcune delle sfide tecniche affrontate dal team. La discussione si è concentrata soprattutto sulle collisioni tra le unità, sul fenomeno del cosiddetto blobbing, ovvero l'ammassamento dei soldati durante gli scontri, e sulle soluzioni legate alla gestione delle collisioni e ai feedback dei combattimenti corpo a corpo.\n\nLA COMMUNITY INBOX E IL MOTORE WARCORE\nLa diretta ha ospitato anche Roberto Geroli, direttore delle tecnologie di base, che ha risposto alle domande della community. Gli argomenti hanno riguardato il futuro di Total War, il motore grafico Warcore e le tecnologie utilizzate per realizzare i giochi della serie, offrendo uno sguardo più approfondito sul lavoro tecnico che accompagna lo sviluppo dei prossimi capitoli.\n\nDOMANDA PER LA COMMUNITY\nQuale progetto aspettate con maggiore interesse tra Total War: WARHAMMER 40,000, il prossimo aggiornamento di WARHAMMER III e MEDIEVAL III?\nRispondi sul canale Youtube!\n\nSe ti piacciono tecnologia, gaming, unboxing e recensioni, segui ZazoomTek.\n\nSubscribe 🌐 zazoomtek.it ▶️ YouTube: @ZazoomTek ❤️ Patreon: ZazoomTek 🎵 TikTok: @zazoomtek 💬 WhatsApp: ZazoomTek",
+      "when": "1 ora fa",
+      "image": "https://yt3.ggpht.com/6lwUc7Dknmv2ifpyHEU4yYGEnFXoxCzYqzzND3zFPfzceu9Ae4jBBimyEL_MaON_K0iwzwqLaRBW=s1178-c-fcrop64=1,32b70000cd48ffff-rw-nd-v1",
+      "images": [
+        {
+          "src": "https://yt3.ggpht.com/6lwUc7Dknmv2ifpyHEU4yYGEnFXoxCzYqzzND3zFPfzceu9Ae4jBBimyEL_MaON_K0iwzwqLaRBW=s1951-rw-nd-v1",
+          "caption": ""
+        }
+      ],
+      "url": "https://www.youtube.com/post/UgkxOjC0KXADrjwGdQeqsALbnr-MnhQ-w3D6",
+      "verified_detail": true,
+      "text_complete": true,
+      "text_source": "youtube-post-detail",
+      "title": "Total War, nuovo gameplay di WARHAMMER 40,000 e aggiornamenti per la saga",
+      "type": "news",
+      "date": "2026-12-16",
+      "published_at": "2026-12-16T11:30:53+00:00",
+      "rank": 4,
+      "channel_id": "UCJs0ZT10hUiPRD0UZtUpI1Q",
+      "topic": "gaming",
+      "category": "news-gaming",
+      "author": "Gimmi",
+      "route_version": 2,
+      "public_slug": "news-gaming-total-war-gameplay-warhammer-40-000-aggiornamenti-saga",
+      "public_path": "/news/news-gaming-total-war-gameplay-warhammer-40-000-aggiornamenti-saga",
+      "seo_pending": true
+    },
+    {
+      "id": "UgkxhZjDl5fEE-3YzuJLxUvUaSMvAPspJ1Cy",
+      "text": "NEWS GAMING: Trove, torna Snowfest 2026 con la nuova invasione degli Snowvader\n\nPer vedere il trailer: @Trove\n\nSnowfest 2026: Snowvasion has arrived in Trove, bringing back the festive winter event until December 29. Players can battle Snowvaders, rescue Classic Snowmen and collect materials to craft exclusive seasonal rewards. New allies, a mount and the special Joyous Jim companion are also waiting to be unlocked.\n\nIl mondo di Trove torna a tingersi di atmosfera natalizia con Snowfest 2026: Snowvasion, l'evento stagionale sviluppato e pubblicato da gamigo. L'invasione degli Snowvader è iniziata e, fino al 29 dicembre, i giocatori potranno affrontare nemici ghiacciati, completare missioni speciali, recuperare ricompense degli anni passati e ottenere nuovi oggetti da collezione.\n\nL'INVASIONE DEGLI SNOWVADER\nGli Snowvader stanno invadendo Trove, con la regione di Permafrost particolarmente colpita. Sconfiggendo questi nemici o raccogliendo i loro resti è possibile ottenere gli Snowvader Remnants, materiali necessari per creare gli oggetti esclusivi dell'evento. Nei mondi di gioco sono inoltre disponibili dungeon speciali a tema natalizio: quelli Christmas Tree a 3 stelle e quelli Present a 1 stella. Qui i giocatori possono incontrare Elfsly e Frostay the Snowman, scoprire le ricette e raccogliere Pristine Snow completando i dungeon dedicati.\n\nSALVARE I CLASSIC SNOWMEN\nCon i materiali recuperati è possibile creare i Classic Snowmen e schierarli a Permafrost per evocare alleati amichevoli. Salvandoli si ottengono Classic Snowman Rescue Badges, utilizzabili per realizzare le nuove ricompense di Snowfest. Il Pristine Snow permette inoltre di sbloccare una selezione di oggetti provenienti dalle precedenti edizioni dell'evento, offrendo ulteriori motivi per esplorare e completare le attività stagionali.\n\nNUOVI ALLEATI E RICOMPENSE\nCompletando gli obiettivi giornalieri della missione, Frostay renderà disponibile la ricetta per costruire il Revived Snowvader, un bersaglio lanciabile che non attacca i giocatori e può essere colpito fino a esplodere, distribuendo bottino ai partecipanti nelle vicinanze. Chi lo lancia ha anche una rara possibilità di ottenere un oggetto scambiabile per sbloccare uno dei nuovi collezionabili. Tra le ricompense inedite figurano il nuovo alleato Snowball-sized Sawyer, l'alleato Snowdog e la cavalcatura Cube-Care 2X. Dal 25 dicembre sarà inoltre possibile visitare l'Hub e interagire con il regalo di Snowfest per ricevere Joyous Jim, un ulteriore alleato speciale.\n\nDATE E PIATTAFORME\nSnowfest 2026: Snowvasion è disponibile dal 15 al 29 dicembre 2026. Trove è free-to-play su PC Windows tramite Steam, PlayStation 4 e Xbox One, ed è giocabile anche su PlayStation 5 e Xbox Series X|S grazie alla retrocompatibilità. L'evento offre nuove attività, oggetti da collezione e contenuti a tema natalizio per accompagnare la community durante le festività.\n\nDOMANDA PER LA COMMUNITY\nQuale ricompensa di Snowfest 2026 vi piacerebbe sbloccare di più: uno dei nuovi alleati, la cavalcatura Cube-Care 2X oppure Joyous Jim?\nRispondi sul canale Youtube!\n\nSe ti piacciono tecnologia, gaming, unboxing e recensioni, segui ZazoomTek.\n\nSubscribe 🌐 zazoomtek.it ▶️ YouTube: @ZazoomTek ❤️ Patreon: ZazoomTek 🎵 TikTok: @zazoomtek 💬 WhatsApp: ZazoomTek",
+      "when": "1 ora fa",
+      "image": "https://yt3.ggpht.com/NforNhRKtbdeE9xbxGLBs8iOVzqsPGQ-aiVRlQeccHT4v5G7HiiyIzwDdxj2lqzYrUhTFUokOsr1=s1080-c-fcrop64=1,38000000c7ffffff-rw-nd-v1",
+      "images": [
+        {
+          "src": "https://yt3.ggpht.com/NforNhRKtbdeE9xbxGLBs8iOVzqsPGQ-aiVRlQeccHT4v5G7HiiyIzwDdxj2lqzYrUhTFUokOsr1=s1920-rw-nd-v1",
+          "caption": ""
+        }
+      ],
+      "url": "https://www.youtube.com/post/UgkxhZjDl5fEE-3YzuJLxUvUaSMvAPspJ1Cy",
+      "verified_detail": true,
+      "text_complete": true,
+      "text_source": "youtube-post-detail",
+      "title": "Trove, torna Snowfest 2026 con la nuova invasione degli Snowvader",
+      "type": "news",
+      "date": "2026-12-16",
+      "published_at": "2026-12-16T11:30:53+00:00",
+      "rank": 5,
+      "channel_id": "UCJs0ZT10hUiPRD0UZtUpI1Q",
+      "topic": "gaming",
+      "category": "news-gaming",
+      "author": "Gimmi",
+      "route_version": 2,
+      "public_slug": "news-gaming-trove-torna-snowfest-2026-invasione-snowvader",
+      "public_path": "/news/news-gaming-trove-torna-snowfest-2026-invasione-snowvader",
+      "seo_pending": true
+    },
+    {
       "id": "UgkxX5s82s7tS2eGOxX439NoOB4cLVVEKSl1",
       "text": "News Speciale: GTA 6, la rapina più assurda diventa virale: i giocatori svuotano le gioiellerie usando… il letame\n\nENGLISH OVERVIEW\n\nGTA 6 players have found an unusual robbery trick: a tractor with a manure spreader can make customers, employees and some guards flee. The discovery is funny, but alarms, cameras and police responses still matter.\n\nLa scoperta che sta facendo impazzire la community\n\nGTA 6 è al centro delle conversazioni online per una trovata assurda. Alcuni giocatori hanno scoperto che un trattore con spandiletame può facilitare le rapine: basta spruzzare il contenuto del rimorchio all'interno di un negozio per provocare la fuga di clienti, dipendenti e, in alcune situazioni, persino guardie. Il filmato di Millzaa, pubblicato il 13 dicembre 2026, ha reso virale il metodo, ripreso da altri creator e raccontato da diverse testate. Non è una strategia ufficiale annunciata da Rockstar, ma una scoperta della community nata osservando le reazioni degli NPC.\n\nCome recuperare il trattore e lo spandiletame\n\nUna posizione segnalata è una fattoria a nord di Belville, dove si trovano trattori e rimorchi da agganciare. In alternativa, dal Capitolo 2 si può incontrare il conducente dell'evento casuale Tractor Revenge, lungo la strada tra lo Starlet Motel e Frogswater. Per collegare il rimorchio bisogna allineare il trattore in retromarcia. Davanti al negozio, occorre rivolgere verso l'ingresso il lato destro dello spandiletame: il getto esce da quella parte.\n\nI comandi su PS5: come svuotare il negozio\n\nCon il rimorchio agganciato, tieni premuto L1 per aprire la ruota delle armi e seleziona Manure Spray; per spruzzare utilizza R1. Posiziona il lato destro del rimorchio verso la porta e continua finché le persone all'interno non scappano. Se una guardia resta nel retro, può essere necessario ripetere l'operazione. A quel punto puoi entrare e affrontare la rapina con meno ostacoli.\n\nDove funziona e dove fallisce\n\nLe prove condivise indicano risultati soprattutto nelle gioiellerie, nei negozi di pegni e in alcuni liquor store. Nelle gioiellerie anche alcune guardie armate possono allontanarsi. Il metodo però non funziona ovunque: nelle banche i clienti possono fuggire, ma le guardie tendono a restare e a reagire; nei covi delle bande i membri continuano a combattere. Payday Loans è un caso intermedio: alcune persone scappano, ma porte riservate al personale e guardie rimaste all'interno possono compromettere il colpo.\n\nAllarmi, telecamere e testimoni: non è una rapina senza rischi\n\nI titoli che promettono rapine sempre senza polizia semplificano troppo. Svuotare il locale non significa completare il colpo senza conseguenze: le telecamere possono continuare a registrare, l'allarme deve essere gestito e i passanti possono vedere il giocatore mentre rompe le vetrine. In alcune prove la polizia viene comunque allertata quando si lascia il negozio o se restano elementi che segnalano il crimine. Il letame crea una distrazione, ma non cancella automaticamente ogni traccia. Anche rubare il trattore può attirare l'attenzione del contadino.\n\nUna trovata comica che mette alla prova le reazioni degli NPC\n\nLa scoperta mostra quanto le reazioni dei personaggi non giocanti possano produrre conseguenze inattese. Un mezzo agricolo diventa uno strumento per pianificare una rapina senza ricorrere subito alle armi. È il genere di scoperta emergente che alimenta la community: un comportamento imprevisto che i giocatori sperimentano, documentano e condividono. L'umorismo irriverente della serie si unisce alla curiosità di capire fin dove arrivano le possibilità offerte dal mondo di gioco.\n\nRockstar correggerà il trucco?\n\nAl 15 dicembre 2026 non risulta una comunicazione ufficiale di Rockstar che definisca il metodo un bug o annunci una correzione. Le prove pubblicate indicano che continua a funzionare dopo gli aggiornamenti precedenti alla sua diffusione. Non sappiamo se gli sviluppatori modificheranno la reazione degli NPC: potrebbe essere un comportamento emergente oppure un'interazione che verrà ribilanciata in una futura patch. È un trucco scoperto dai giocatori, non una tecnica garantita per ogni negozio o per tutte le versioni future.\n\nConclusioni: la rapina più sporca di GTA 6 è anche una delle più divertenti\n\nIl trattore con lo spandiletame è uno dei fenomeni più curiosi della community di GTA 6. Svuotare una gioielleria facendo scappare clienti e guardie con una nuvola di letame è una scena surreale, ma il metodo ha limiti precisi: non funziona ovunque e non elimina telecamere, allarmi, testimoni o rischio di polizia. Resta una delle scoperte più bizzarre della settimana e un esempio di come GTA 6 continui a sorprendere chi sperimenta le possibilità del suo mondo.\n\nProvereste una rapina con il trattore e lo spandiletame oppure preferite i metodi tradizionali?\n\nRispondi su YouTube!\n\n#GTA6 #GTAVI #RockstarGames #PS5 #Gaming #Videogiochi #GTA6Secrets #ZazoomTek",
       "when": "2 ore fa",
