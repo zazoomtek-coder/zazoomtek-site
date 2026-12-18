@@ -2,6 +2,92 @@
   "source": "YouTube Community import - recupero verificato del 19/11/2026",
   "posts": [
     {
+      "id": "UgkxJrbo9qG5-U6FuEGtPZCF23Nblm6utwTJ",
+      "text": "NEWS TECH: Roblox, video YouTube e false estensioni mettono a rischio account IA e dati personali\n\nRoblox-themed YouTube videos are directing users to malicious browser extensions. The malware can steal passwords, payment information, browser sessions and cryptocurrency wallet recovery phrases. AI services including ChatGPT, Claude and Gemini are also among the targets.\n\nUna campagna malware individuata da Check Point Research sfrutta la popolarità di Roblox per attirare gli utenti verso estensioni apparentemente utili, ma progettate per sottrarre informazioni personali. I ricercatori hanno identificato 1.075 video pubblicati su 334 canali YouTube, capaci di raggiungere complessivamente 3,57 milioni di visualizzazioni. I contenuti promuovono strumenti per gestire più account, attivare shader, copiare giochi o modificare gli abiti dei personaggi, indirizzando gli spettatori verso siti esterni da cui scaricare software malevolo.\n\nLA CAMPAGNA SU YOUTUBE\nUna parte rilevante della diffusione passa attraverso canali compromessi, alcuni dei quali in precedenza erano dedicati alla musica, alla riparazione di automobili e persino a servizi pubblici. I link possono essere aggiornati nelle descrizioni e nei commenti in evidenza, permettendo agli attaccanti di sostituire i domini bloccati senza perdere la visibilità dei video già pubblicati. In alcuni casi, il raggiro sarebbe iniziato con false proposte di recensioni retribuite, utilizzate per ottenere l'accesso agli account Google e assumere il controllo dei canali.\n\nCOSA RUBANO LE ESTENSIONI MALEVOLE\nL'installazione viene presentata come una procedura semplice, ma richiede spesso di scaricare archivi da siti esterni, attivare la modalità sviluppatore di Chrome e caricare manualmente le estensioni, evitando i normali controlli del Chrome Web Store. Dietro alcune funzionalità realmente disponibili si nascondono strumenti capaci di sottrarre cookie, token di autenticazione, password, cronologia di navigazione, dati delle carte di pagamento e sessioni di servizi come Discord e Telegram Web. Alcune varianti possono inoltre cercare negli appunti e nella memoria del browser le frasi di recupero dei portafogli di criptovalute, acquisire schermate e impartire comandi attraverso sistemi di controllo remoto.\n\nNEL MIRINO ANCHE CHATGPT E GLI ALTRI SERVIZI IA\nUno degli aspetti più delicati della ricerca riguarda il targeting esplicito degli account di intelligenza artificiale. Le estensioni analizzate cercano sessioni associate a ChatGPT, Claude, Gemini, Microsoft Copilot, Perplexity, Midjourney, DeepSeek e Kimi, oltre a piattaforme per sviluppatori e servizi API come OpenAI, Anthropic, OpenRouter, Together AI e Groq. Il furto di un cookie di sessione potrebbe consentire agli aggressori di riutilizzare una sessione autenticata e accedere alle informazioni disponibili nell'account compromesso. Se vengono sottratti anche gli accessi alle piattaforme API, potrebbero essere create chiavi utilizzate per generare consumi addebitati alla vittima. Alcune varianti vanno persino oltre il browser, scaricando ulteriori componenti malevoli attraverso comandi PowerShell.\n\nCOME DIFENDERSI\nCheck Point raccomanda di evitare estensioni distribuite attraverso descrizioni e commenti di YouTube o siti non ufficiali, soprattutto quando richiedono l'attivazione della modalità sviluppatore o l'esecuzione di comandi aggiuntivi. È importante controllare attentamente le autorizzazioni richieste, eliminare le estensioni sconosciute o inutilizzate e, quando possibile, separare le attività di gioco da quelle sensibili sui computer condivisi in famiglia. Anche gli account IA devono essere considerati strumenti sensibili, perché possono contenere informazioni personali e professionali. La ricerca evidenzia inoltre come strumenti di sviluppo assistiti dall'intelligenza artificiale possano facilitare la replica e l'adattamento di campagne malevole da parte di operatori differenti.\n\nDOMANDA PER LA COMMUNITY\nQuando installate un'estensione per Roblox o per il browser, controllate sempre la provenienza e le autorizzazioni richieste oppure vi affidate alle indicazioni dei video su YouTube?\nRispondi sul canale Youtube!\n\nSe ti piacciono tecnologia, gaming, unboxing e recensioni, segui ZazoomTek.\n\nSubscribe 🌐 zazoomtek.it ▶️ YouTube: @ZazoomTek ❤️ Patreon: ZazoomTek 🎵 TikTok: @zazoomtek 💬 WhatsApp: ZazoomTek\n\n#Roblox #Cybersecurity #Malware #YouTube #ChatGPT #IntelligenzaArtificiale #AI #Phishing #BrowserSecurity #CheckPoint #SicurezzaInformatica #ZazoomTek",
+      "when": "24 minuti fa",
+      "image": "https://yt3.ggpht.com/IszVVlhkG_JenN8-qR2E5VtOde_ztkBOaaQmIYKZbf3KMGfLQbKwOXh8FllCEgkrFTzMzNMCGZQN=s1409-c-fcrop64=1,61130000eda4ffff-rw-nd-v1",
+      "images": [
+        {
+          "src": "https://yt3.ggpht.com/IszVVlhkG_JenN8-qR2E5VtOde_ztkBOaaQmIYKZbf3KMGfLQbKwOXh8FllCEgkrFTzMzNMCGZQN=s2566-rw-nd-v1",
+          "caption": ""
+        }
+      ],
+      "url": "https://www.youtube.com/post/UgkxJrbo9qG5-U6FuEGtPZCF23Nblm6utwTJ",
+      "verified_detail": true,
+      "text_complete": true,
+      "text_source": "youtube-post-detail",
+      "title": "Roblox, video YouTube e false estensioni mettono a rischio account IA e dati personali",
+      "type": "news",
+      "date": "2026-12-18",
+      "published_at": "2026-12-18T18:07:02+00:00",
+      "rank": 0,
+      "channel_id": "UCJs0ZT10hUiPRD0UZtUpI1Q",
+      "topic": "tech",
+      "category": "news-tech",
+      "author": "Gimmi",
+      "route_version": 2,
+      "public_slug": "news-tech-roblox-video-youtube-false-estensioni-mettono-rischio-acco",
+      "public_path": "/news/news-tech-roblox-video-youtube-false-estensioni-mettono-rischio-acco",
+      "seo_pending": true
+    },
+    {
+      "id": "Ugkx30uBLPaVF1IuIbFoANFLy0FKOZnsrWuK",
+      "text": "NEWS EXTRA: WOWCube si prepara a CES 2027 con nuove funzioni AI e collaborazioni ufficiali\n\nWOWCube is preparing to showcase its latest innovations at CES 2027. The interactive gaming device will feature new AI integrations and collaborations with well-known brands. Visitors can experience games and puzzles through its six-sided interactive design.\n\nWOWCube si prepara a tornare protagonista al CES 2027 di Las Vegas, in programma a gennaio, con nuove funzionalità, contenuti aggiornati e collaborazioni con importanti marchi dell'intrattenimento. Il dispositivo interattivo, già premiato nelle precedenti edizioni del CES, presenterà un'anteprima delle integrazioni basate sull'intelligenza artificiale e nuove esperienze dedicate al gioco e alla creatività. Tra le collaborazioni annunciate figurano Il Piccolo Principe, Cut the Rope, Taito con Space Invaders e Spin Master con il celebre Cubo di Rubik.\n\nNUOVE FUNZIONI AI E COLLABORAZIONI\nL'appuntamento del CES 2027 sarà l'occasione per mostrare gli ultimi aggiornamenti del catalogo WOWCube e le novità legate all'intelligenza artificiale. Le collaborazioni ufficiali porteranno sul dispositivo universi e giochi conosciuti, tra cui Space Invaders, Cut the Rope e il Cubo di Rubik. Il team offrirà inoltre dimostrazioni pratiche per presentare le possibilità offerte dalle nuove esperienze interattive.\n\nUN DISPOSITIVO INTERATTIVO A SEI LATI\nWOWCube integra 24 schermi digitali resistenti ai graffi distribuiti sulle sei facce e giroscopi capaci di rilevare i movimenti nello spazio tridimensionale. Per giocare è possibile ruotare, inclinare e scuotere il dispositivo, interagendo direttamente con i contenuti. Oltre ai classici reinterpretati, come Space Invaders e Cut the Rope, sono presenti esperienze ispirate a giochi popolari come 2048 e titoli sviluppati appositamente per questa particolare piattaforma.\n\nGIOCO, APPRENDIMENTO E SVILUPPO\nWOWCube non è soltanto un dispositivo per giocare, ma anche una piattaforma aperta alla creazione di nuovi contenuti. Grazie a un SDK e a un portale dedicato agli sviluppatori, è possibile progettare e caricare giochi, applicazioni e strumenti interattivi basati sul movimento e sull'interazione tridimensionale. Il prodotto è inoltre certificato STEM.org e punta a favorire capacità come ragionamento spaziale, risoluzione dei problemi e coordinazione tra occhi e mani, rivolgendosi sia ai più giovani sia agli adulti.\n\nAPPUNTAMENTO A CES 2027\nIl team WOWCube sarà presente al CES dal 6 all'8 gennaio 2027 per incontri, interviste e dimostrazioni su appuntamento. Il dispositivo aveva già ottenuto il riconoscimento People's Choice Award nel concorso Last Gadget Standing al CES 2020 ed era stato selezionato come CES 2021 Innovation Awards Honoree. Dopo la presentazione del modello WOWCube 1.5 al CES 2026, l'azienda punta ora a mostrare l'evoluzione della piattaforma e le nuove possibilità offerte dall'intelligenza artificiale.\n\nDOMANDA PER LA COMMUNITY\nTi piacerebbe provare un dispositivo come WOWCube, che permette di giocare muovendo fisicamente un cubo interattivo?\n\nRispondi sul canale Youtube!\n\nSe ti piacciono tecnologia, gaming, unboxing e recensioni, segui ZazoomTek.\n\nSubscribe 🌐 zazoomtek.it ▶️ YouTube: @ZazoomTek ❤️ Patreon: ZazoomTek 🎵 TikTok: @zazoomtek 💬 WhatsApp: ZazoomTek\n\n#WOWCube #CES2027 #IntelligenzaArtificiale #SpaceInvaders #CutTheRope #RubiksCube #Gaming #Gadget #Tecnologia #STEM #ZazoomTek",
+      "when": "27 minuti fa",
+      "image": "https://yt3.ggpht.com/dN3yityxt8JtqM8S3C3A3Ixg4-5ix_JSjNkr04wDQRwMGuTtixtu5IWn1X_6RhOamLwkuF5_s_qV=s667-c-fcrop64=1,2aa00000d55fffff-rw-nd-v1",
+      "images": [
+        {
+          "src": "https://yt3.ggpht.com/dN3yityxt8JtqM8S3C3A3Ixg4-5ix_JSjNkr04wDQRwMGuTtixtu5IWn1X_6RhOamLwkuF5_s_qV=s1000-rw-nd-v1",
+          "caption": ""
+        }
+      ],
+      "url": "https://www.youtube.com/post/Ugkx30uBLPaVF1IuIbFoANFLy0FKOZnsrWuK",
+      "verified_detail": true,
+      "text_complete": true,
+      "text_source": "youtube-post-detail",
+      "title": "WOWCube si prepara a CES 2027 con nuove funzioni AI e collaborazioni ufficiali",
+      "type": "extra",
+      "date": "2026-12-18",
+      "published_at": "2026-12-18T18:04:02+00:00",
+      "rank": 1,
+      "channel_id": "UCJs0ZT10hUiPRD0UZtUpI1Q",
+      "category": "extra",
+      "author": "Alex",
+      "route_version": 2,
+      "public_slug": "news-extra-wowcube-si-prepara-ces-2027-funzioni-collaborazioni-uffic",
+      "public_path": "/extra/news-extra-wowcube-si-prepara-ces-2027-funzioni-collaborazioni-uffic",
+      "seo_pending": true
+    },
+    {
+      "id": "UgkxyK8rOj7i7WXiDIek8fjWWNWKqcs0u4Vg",
+      "text": "NEWS GAMING: Monster Hunter Outlanders, la Stagione 1 arriva il 25 dicembre con nuove cacce e avventuriere\n\nMonster Hunter Outlanders launches Season 1 on December 25, 2026. The update introduces two new adventurers, Yumia and Vitrana, alongside the volcanic Magma Lake region. Players can also face transformed Elder Dragon Ruger Aidal and take part in special limited-time hunts.\n\nTiMi Studio Group annuncia il debutto della Stagione 1 di Monster Hunter Outlanders, in arrivo il 25 dicembre 2026 su dispositivi mobile. Il nuovo aggiornamento amplia l'esperienza action-survival ispirata alla serie Monster Hunter con una nuova area vulcanica, due avventuriere da reclutare, eventi speciali dedicati a mostri iconici e una nuova forma trasformata del Drago anziano Ruger Aidal. I contenuti accompagneranno i giocatori durante le festività e nelle prime settimane del 2027.\n\nRUGER AIDAL TORNA IN UNA NUOVA FORMA\nDal 1° gennaio al 18 febbraio 2027 sarà possibile affrontare Ruger Aidal nella sua forma trasformata Umbral. Dopo il precedente scontro, la creatura, un tempo dorata e radiosa, ha assunto un aspetto più sinistro e può sfruttare l'energia racchiusa al proprio interno per scatenare feroci contrattacchi. I cacciatori dovranno rintracciarla nella sua tana e prepararsi a una nuova battaglia contro questo Drago anziano.\n\nYUMIA E VITRANA ENTRANO NELLA SQUADRA\nLa Stagione 1 introduce due nuove avventuriere disponibili attraverso periodi di reclutamento limitati. Yumia utilizza la Charge Blade, un'arma che permette di alternare modalità Spada e Ascia, accumulando energia per poi liberare attacchi consecutivi. È specializzata nell'elemento Drago e sarà reclutabile dal 25 dicembre 2026 al 22 gennaio 2027. Vitrana combatte invece con la lancia ed è specializzata nell'elemento Ghiaccio: accumula energia della tempesta attraverso attacchi e parate, entrando poi in uno stato di burrasca che potenzia le sue offensive. Il suo periodo di reclutamento andrà dal 22 gennaio al 18 febbraio 2027.\n\nMAGMA LAKE E NUOVE CACCE SPECIALI\nTra le novità principali arriva Magma Lake, la quinta area del gioco: una regione vulcanica caratterizzata da laghi di magma, aria ricca di zolfo e intensa attività geologica. L'ambiente ospita creature adattate a condizioni estreme e offre nuove opportunità di esplorazione. Dal 25 dicembre 2026 al 7 gennaio 2027 sarà inoltre disponibile una caccia speciale contro Zinogre, il Wyvern zannuto conosciuto come Wyvern Lupo Tonante, con ricompense come una statuetta, contratti e materiali per i potenziamenti. Dal 29 gennaio al 14 febbraio 2027 toccherà invece al Drago anziano Teostra, protagonista di una sfida in due fasi che permetterà di ottenere un ciondolo esclusivo, contratti e materiali.\n\nEVENTI E RICOMPENSE AGGIUNTIVE\nIl programma stagionale comprende anche una Collezione limitata per le festività invernali e il Capodanno, disponibile dal 27 dicembre 2026 al 18 febbraio 2027, con contratti per reclutare avventurieri e Zenny per i potenziamenti. Dal 25 dicembre al 22 gennaio sarà inoltre possibile reclutare gratuitamente il nuovo Buddy Thornwind attraverso l'evento dedicato alla fornace ribollente di Rutaco. Aumentando il livello della fornace si potranno ottenere anche Rutacoin e biglietti Contratto in evidenza.\n\nDOMANDA PER LA COMMUNITY\nQuale novità della Stagione 1 ti incuriosisce di più: affrontare Ruger Aidal, reclutare Yumia e Vitrana oppure esplorare Magma Lake?\n\nRispondi sul canale Youtube!\n\nSe ti piacciono tecnologia, gaming, unboxing e recensioni, segui ZazoomTek.\n\nSubscribe 🌐 zazoomtek.it ▶️ YouTube: @ZazoomTek ❤️ Patreon: ZazoomTek 🎵 TikTok: @zazoomtek 💬 WhatsApp: ZazoomTek\n\n#MonsterHunterOutlanders #MonsterHunter #Capcom #TiMiStudioGroup #RugerAidal #Yumia #Vitrana #Zinogre #Teostra #MobileGaming #Gaming #ZazoomTek",
+      "when": "29 minuti fa",
+      "image": "https://yt3.ggpht.com/OIr8796TEvQGDQFnanRz4x5vgBQ3HxPwU7hkIwL6ZBE_ecQ6J9rQa3FaHSWiZPqUjHpNZ3SVU4KTEg=s658-c-fcrop64=1,38030000c7fcffff-rw-nd-v1",
+      "images": [
+        {
+          "src": "https://yt3.ggpht.com/OIr8796TEvQGDQFnanRz4x5vgBQ3HxPwU7hkIwL6ZBE_ecQ6J9rQa3FaHSWiZPqUjHpNZ3SVU4KTEg=s1170-rw-nd-v1",
+          "caption": ""
+        }
+      ],
+      "url": "https://www.youtube.com/post/UgkxyK8rOj7i7WXiDIek8fjWWNWKqcs0u4Vg",
+      "verified_detail": true,
+      "text_complete": true,
+      "text_source": "youtube-post-detail",
+      "title": "Monster Hunter Outlanders, la Stagione 1 arriva il 25 dicembre con nuove cacce e avventuriere",
+      "type": "news",
+      "date": "2026-12-18",
+      "published_at": "2026-12-18T18:02:02+00:00",
+      "rank": 2,
+      "channel_id": "UCJs0ZT10hUiPRD0UZtUpI1Q",
+      "topic": "gaming",
+      "category": "news-gaming",
+      "author": "Gimmi",
+      "route_version": 2,
+      "public_slug": "news-gaming-monster-hunter-outlanders-stagione-1-arriva-25-dicembre",
+      "public_path": "/news/news-gaming-monster-hunter-outlanders-stagione-1-arriva-25-dicembre",
+      "seo_pending": true
+    },
+    {
       "id": "Ugkx8BEE0fW-FxIvNo2951ZLMZoXVAVIZ_HK",
       "text": "NEWS GAMING: Vindictus Defying Fate, beta aperta dal 6 gennaio 2027\n\nThe open beta for Vindictus: Defying Fate begins January 6, 2027. Players can choose from six characters, explore Ainle and challenge new bosses in solo or multiplayer. PC and PS5 players will also be able to team up through cross-play.\n\nNEXON ha annunciato le date dell'Open Beta Test di Vindictus: Defying Fate, accompagnando la presentazione con un nuovo trailer dedicato al gameplay. La fase di prova aperta inizierà il 6 gennaio 2027 e permetterà ai giocatori di scoprire nuovi contenuti, personaggi e combattimenti all'interno del mondo fantasy medievale del gioco.\n\nDATE E PIATTAFORME DELLA BETA\n\nL'Open Beta Test si svolgerà dal 6 all'11 gennaio 2027, secondo il fuso orario PST. A seguire è previsto un test tecnico di due giorni, dal 12 al 13 gennaio. Sarà possibile partecipare su PC tramite Steam e Nexon.com, oltre che su PlayStation 5 e PlayStation 5 Pro. Non sarà necessaria alcuna pre-registrazione per accedere alla prova.\n\nSEI PERSONAGGI GIOCABILI E NUOVI CONTENUTI\n\nLa beta metterà a disposizione sei personaggi giocabili, includendo il debutto di Noctia, un personaggio originale creato per il gioco, e l'arrivo di Hurk. Sarà inoltre possibile esplorare la nuova regione di Ainle e affrontare ulteriori boss, sia in modalità giocatore singolo sia in multiplayer.\n\nCROSS-PLAY TRA PC E PLAYSTATION\n\nUna delle caratteristiche più interessanti della prova sarà il supporto al cross-play tra PC e PlayStation 5, che consentirà agli utenti delle due piattaforme di collaborare nelle battaglie. L'esperienza promette combattimenti intensi, scontri contro boss imponenti e un'ambientazione fantasy oscura ispirata anche alla mitologia celtica.\n\nUN ACTION RPG FANTASY IN SVILUPPO\n\nVindictus: Defying Fate combina combattimenti dinamici con elementi ruolistici e possibilità di personalizzazione. Il cast comprende personaggi con abilità e combinazioni di attacchi differenti, mentre i nemici includono creature Fomoriane e mostri dalle dimensioni imponenti. Il gioco è attualmente in sviluppo per PC Windows e console.\n\nDOMANDA PER LA COMMUNITY\nQuale personaggio proverete per primo nella beta di Vindictus: Defying Fate, Noctia, Hurk o uno dei protagonisti già conosciuti?\n\nRispondi sul canale Youtube!\n\nSe ti piacciono tecnologia, gaming, unboxing e recensioni, segui ZazoomTek.\n\nSubscribe 🌐 zazoomtek.it ▶️ YouTube: @ZazoomTek ❤️ Patreon: ZazoomTek 🎵 TikTok: @zazoomtek 💬 WhatsApp: ZazoomTek\n\n#VindictusDefyingFate #Vindictus #NEXON #OpenBeta #Noctia #Hurk #ActionRPG #FantasyGame #CrossPlay #PlayStation5 #PCGaming #Steam #ZazoomTek",
       "when": "1 ora fa",
