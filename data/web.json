@@ -1,52 +1,52 @@
 {
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "items": [
     {
       "source": "HDblog",
-      "title": "Anche Grok ha la sua prima denuncia per il suicidio di un utente",
-      "url": "https://www.hdblog.it/tecnologia/articoli/n680744/grok-ai-denuncia-suicidio-utente/",
-      "image": "https://hd2.tudocdn.net/1349230?w=660",
-      "date": "2026-12-18",
+      "title": "ChatGPT Skydive arriva su Android, ma per ora non è unapp ufficiale",
+      "url": "https://www.hdblog.it/android/articoli/n680752/chatgpt-skydive-android-joyride-porting-voce/",
+      "image": "https://hd2.tudocdn.net/1391928?w=660",
+      "date": "2026-12-19",
       "from_feed": true
     },
     {
       "source": "SmartWorld",
-      "title": "007 First Light avrà un seguito, è ufficiale: IO Interactive e Amazon sono già al lavoro",
-      "url": "https://www.smartworld.it/news/007-first-light-seguito-io-interactive.html",
-      "image": "https://www.smartworld.it/images/2026/05/26/007-first-light-screenshot-5--orig.jpg",
-      "date": "2026-12-18",
+      "title": "Gemini su Google Nest Mini dice a un utente in Germania che Babbo Natale non esiste",
+      "url": "https://www.smartworld.it/news/gemini-babbo-natale-google-nest-mini-risposte.html",
+      "image": "https://www.smartworld.it/images/2026/12/19/babbo-natale-orig.jpg",
+      "date": "2026-12-19",
       "from_feed": true
     },
     {
       "source": "DDay.it",
-      "title": "L’impero di Dreame scricchiola. Il gigante dei robot domestici ha finanziato un sogno con i soldi delle amministrazioni cinesi",
-      "url": "https://www.dday.it/redazione/59945/limpero-di-dreame-scricchiola-il-gigante-dei-robot-domestici-ha-finanziato-un-sogno-con-i-soldi-delle-amministrazioni-cinesi",
+      "title": "Google lancia Gemini Helium, costa meno della metà del Gemini più caro e nei test fa quasi lo stesso punteggio",
+      "url": "https://www.dday.it/redazione/59947/google-lancia-gemini-helium-costa-meno-della-meta-del-gemini-piu-caro-e-nei-test-fa-quasi-lo-stesso-punteggio",
       "image": "",
-      "date": "2026-12-18",
+      "date": "2026-12-19",
       "from_feed": true
     },
     {
       "source": "Tom's Hardware",
-      "title": "Iperammortamento, la pratica per i beni 2026 va chiusa entro dicembre (o si aspetta un anno)",
-      "url": "https://www.tomshw.it/business/iperammortamento-la-pratica-per-i-beni-2026-va-chiusa-entro-dicembre-o-si-aspetta-un-anno",
-      "image": "https://cdn.tomshw.it/storage/media/2026/12/130436/03-iperammortamento-31-dicembre.jpg",
-      "date": "2026-12-18",
+      "title": "Panasonic Lumix S9: il kit mirrorless per foto e video è scontato di oltre 200€",
+      "url": "https://www.tomshw.it/offerte/panasonic-lumix-s9-il-kit-mirrorless-per-foto-e-video-e-scontato-di-oltre-200eur",
+      "image": "https://cdn.tomshw.it/storage/media/2026/12/129920/B0DJH1D75C.webp",
+      "date": "2026-12-19",
       "from_feed": true
     },
     {
       "source": "Hardware Upgrade",
-      "title": "Bitdefender lancia Secure Unified per gli MSP con protezione unificata e SOC integrato",
-      "url": "https://edge9.hwupgrade.it/news/security/bitdefender-lancia-secure-unified-per-gli-msp-con-protezione-unificata-e-soc-integrato_163728.html",
+      "title": "Hyundai IONIQ 6 N, la prova: 650 CV e il divertimento di una sportiva termica, ma è elettrica",
+      "url": "https://greenmove.hwupgrade.it/articoli/auto-elettriche/7369/hyundai-ioniq-6-n-la-prova-650-cv-e-il-divertimento-di-una-sportiva-termica-ma-e-elettrica_index.html",
       "image": "",
-      "date": "2026-12-18",
+      "date": "2026-12-19",
       "from_feed": true
     },
     {
       "source": "Punto Informatico",
-      "title": "Cloudflare: il 60% delle richieste web arriva dai bot AI",
-      "url": "https://www.punto-informatico.it/cloudflare-60-percento-richieste-http-bot-ai/",
-      "image": "https://www.punto-informatico.it/app/uploads/2026/12/Cloudflare-Radar-2026.jpg",
-      "date": "2026-12-18",
+      "title": "Google Helium: efficienza e velocità nelle attività agentiche",
+      "url": "https://www.punto-informatico.it/google-helium-efficienza-velocita-attivita-agentiche/",
+      "image": "https://www.punto-informatico.it/app/uploads/2026/12/Gemini-Helium.jpg",
+      "date": "2026-12-19",
       "from_feed": true
     }
   ]
