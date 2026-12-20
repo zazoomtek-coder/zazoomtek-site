@@ -3,18 +3,18 @@
   "items": [
     {
       "source": "HDblog",
-      "title": "Intercom è un assistente AI che stampa post-it",
-      "url": "https://www.hdblog.it/hardware/articoli/n680775/intercom-assistente-ai-stampa-post-it/",
-      "image": "https://hd2.tudocdn.net/1393006?w=660",
+      "title": "Come funziona Alexa: dalla nostra voce all'AI",
+      "url": "https://www.hdblog.it/amazon/articoli/n680131/come-funziona-alexa-dalla-nostra-voce-allai/",
+      "image": "https://hd2.tudocdn.net/1374422?w=660",
       "date": "2026-12-20",
       "from_feed": true
     },
     {
       "source": "SmartWorld",
-      "title": "Gemini su Google Nest Mini dice a un utente in Germania che Babbo Natale non esiste",
-      "url": "https://www.smartworld.it/news/gemini-babbo-natale-google-nest-mini-risposte.html",
-      "image": "https://www.smartworld.it/images/2026/12/19/babbo-natale-orig.jpg",
-      "date": "2026-12-19",
+      "title": "WhatsApp testa gli Zap, foto e video che durano 24 ore e non si possono salvare con lo screenshot",
+      "url": "https://www.smartworld.it/news/whatsapp-zap-foto-video-effimeri-beta-android.html",
+      "image": "https://www.smartworld.it/images/2026/12/20/whatsapp-zap-orig.png",
+      "date": "2026-12-20",
       "from_feed": true
     },
     {
@@ -27,25 +27,25 @@
     },
     {
       "source": "Tom's Hardware",
-      "title": "SwitchBot Curtain 3 apre e chiude le tende dall’app, senza attrezzi",
-      "url": "https://www.tomshw.it/offerte/switchbot-curtain-3-apre-e-chiude-le-tende-dallapp-senza-attrezzi",
-      "image": "https://cdn.tomshw.it/storage/media/2026/12/129942/B0F5QLDY8B.webp",
+      "title": "La dash cam Garmin registra la strada e salva i video in caso di incidente",
+      "url": "https://www.tomshw.it/offerte/la-dash-cam-garmin-registra-la-strada-e-salva-i-video-in-caso-di-incidente",
+      "image": "https://cdn.tomshw.it/storage/media/2026/12/129949/B0DDT9N1TH.webp",
       "date": "2026-12-20",
       "from_feed": true
     },
     {
       "source": "Hardware Upgrade",
-      "title": "Una bandiera di Taiwan in un garage di GTA 6 fa scattare la censura in Cina: stop alle dirette streaming",
-      "url": "https://gaming.hwupgrade.it/news/videogames/una-bandiera-di-taiwan-in-un-garage-di-gta-6-fa-scattare-la-censura-in-cina-stop-alle-dirette-streaming_163767.html",
+      "title": "007 First Light avrà un sequel, confermato il ritorno di James Bond",
+      "url": "https://gaming.hwupgrade.it/news/videogames/007-first-light-avra-un-sequel-confermato-il-ritorno-di-james-bond_163770.html",
       "image": "",
       "date": "2026-12-20",
       "from_feed": true
     },
     {
       "source": "Punto Informatico",
-      "title": "Nuovo conto corrente online per il 2027: ecco l’offerta di SelfyConto",
-      "url": "https://www.punto-informatico.it/fintech/conti/nuovo-conto-corrente-online-per-il-2027-ecco-lofferta-di-selfyconto/",
-      "image": "https://www.punto-informatico.it/app/uploads/2026/11/selfyconto-controllo-totale-tue-finanze-fino-250-euro-buoni-amazon.jpg",
+      "title": "Lo smartphone da scegliere per rapporto qualità prezzo? Samsung Galaxy S26 FE",
+      "url": "https://www.punto-informatico.it/smartphone-da-scegliere-per-rapporto-qualita-prezzo-samsung-galaxy-s26-fe/",
+      "image": "https://www.punto-informatico.it/app/uploads/2026/12/smartphone-da-scegliere-per-rapporto-qualita-prezzo-samsung-galaxy-s26-fe.jpg",
       "date": "2026-12-20",
       "from_feed": true
     }
