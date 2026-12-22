@@ -1,6 +1,108 @@
 {
   "posts": [
     {
+      "slug": "whatsapp-web-guida-completa-per-collegare-il-pc-e-proteggere-il-proprio-account",
+      "title": "WhatsApp Web, guida completa per collegare il PC e proteggere il proprio account",
+      "category": "guide",
+      "image": "/assets/uploads/whatsapp-web-guida-completa-per-collegare-il-pc-e-proteggere-il-proprio-account/4ecf590144ef4c10b9cd.webp",
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "WhatsApp Web è tra le ricerche più popolari in Italia e continua a essere uno strumento comodo per chi lavora o comunica molte ore davanti al computer. Permette di leggere e inviare messaggi dal browser, condividere documenti e foto e gestire le conversazioni con tastiera e mouse, senza dover installare necessariamente il programma desktop. La comodità, però, richiede attenzione: quando colleghi un computer al tuo profilo, autorizzi quel dispositivo ad accedere alle chat. Ecco come configurare il servizio e controllare che nessun altro sia rimasto collegato."
+        },
+        {
+          "type": "paragraph",
+          "text": "1. Come accedere a WhatsApp Web"
+        },
+        {
+          "type": "paragraph",
+          "text": "Dal computer apri il browser e digita direttamente l’indirizzo ufficiale web.whatsapp.com. Sullo schermo comparirà un codice QR. Prendi lo smartphone sul quale è attivo il tuo account WhatsApp e apri l’applicazione. Su Android entra nel menu con i tre puntini e seleziona Dispositivi collegati; su iPhone apri Impostazioni e poi Dispositivi collegati. Tocca Collega un dispositivo, conferma l’identità se richiesto e inquadra il codice QR mostrato sul monitor. Dopo pochi istanti le conversazioni saranno disponibili nel browser. Se il QR non viene riconosciuto, aggiorna WhatsApp, controlla la connessione e ricarica la pagina ufficiale."
+        },
+        {
+          "type": "paragraph",
+          "text": "2. Come collegare il PC senza usare il QR"
+        },
+        {
+          "type": "paragraph",
+          "text": "WhatsApp Web supporta anche il collegamento tramite numero di telefono, quando l’opzione è disponibile. Nella schermata di accesso scegli Collega con numero di telefono, inserisci il numero associato all’account e segui le istruzioni. Il servizio mostrerà un codice da confermare sul telefono principale, nella sezione dedicata ai dispositivi collegati. Prima di autorizzare, controlla che il dispositivo indicato sia davvero il tuo computer. Non inserire mai codici ricevuti o mostrati da pagine sconosciute: la procedura deve essere avviata da WhatsApp Web o dall’app ufficiale."
+        },
+        {
+          "type": "paragraph",
+          "text": "3. Come controllare chi è collegato al tuo account"
+        },
+        {
+          "type": "paragraph",
+          "text": "Questa è una delle verifiche più importanti e dovrebbe diventare un’abitudine. Apri WhatsApp sul telefono e vai su Dispositivi collegati. Troverai l’elenco delle sessioni associate al profilo, con informazioni sul tipo di dispositivo e sull’ultima attività, quando disponibili. Se riconosci soltanto il tuo PC personale e gli altri dispositivi che utilizzi, non devi fare nulla. Se compare un computer, un browser o una sessione che non riconosci, selezionala e premi Esci. In questo modo interrompi l’accesso da quel dispositivo. Se hai dubbi, puoi scollegare tutte le sessioni che non ti servono e collegare nuovamente soltanto quelle personali."
+        },
+        {
+          "type": "paragraph",
+          "text": "4. Il rischio dei falsi codici QR"
+        },
+        {
+          "type": "paragraph",
+          "text": "Non scansionare codici QR trovati in messaggi, email, annunci, pagine web o presunti concorsi se non sai esattamente a cosa servono. Un truffatore può cercare di convincerti ad autorizzare il collegamento del suo dispositivo al tuo account, magari presentando la scansione come una verifica, un voto o una procedura per ricevere un premio. Il punto fondamentale è questo: il QR di accesso a WhatsApp Web va scansionato soltanto quando sei tu ad aver aperto il sito ufficiale sul computer che vuoi collegare. Non autorizzare richieste che non hai avviato e non condividere mai codici di verifica o password con altre persone, nemmeno se dichiarano di essere dell'assistenza."
+        },
+        {
+          "type": "paragraph",
+          "text": "5. Attiva le protezioni aggiuntive"
+        },
+        {
+          "type": "paragraph",
+          "text": "Apri le impostazioni dell’account e configura la verifica in due passaggi, scegliendo una password robusta e un indirizzo email di recupero se richiesto. Dove disponibile, puoi configurare anche una passkey, che utilizza il sistema di sicurezza del dispositivo, come impronta digitale, riconoscimento del volto o codice di sblocco. Mantieni aggiornati WhatsApp, il sistema operativo e il browser. Proteggi inoltre il computer con una password o un sistema biometrico e non lasciare aperta la sessione su PC condivisi. Le funzioni e i percorsi dei menu possono cambiare leggermente tra Android, iPhone e versioni dell’app."
+        },
+        {
+          "type": "paragraph",
+          "text": "6. Cosa fare se hai usato un computer pubblico o condiviso"
+        },
+        {
+          "type": "paragraph",
+          "text": "Se hai effettuato l’accesso su un PC di un albergo, una biblioteca, un ufficio condiviso o un dispositivo non tuo, esci da WhatsApp Web prima di allontanarti. Se hai dimenticato di farlo, apri WhatsApp sullo smartphone, entra in Dispositivi collegati, seleziona la sessione corrispondente e tocca Esci. Non affidarti soltanto alla chiusura della scheda o del browser: controlla sempre dall’app che il dispositivo sia stato scollegato. Evita anche di salvare password o credenziali su computer utilizzati da altre persone."
+        },
+        {
+          "type": "paragraph",
+          "text": "7. Cosa fare se trovi un dispositivo sconosciuto"
+        },
+        {
+          "type": "paragraph",
+          "text": "Scollegalo immediatamente dalla sezione Dispositivi collegati. Poi attiva o aggiorna la verifica in due passaggi, controlla che email e numero associati all’account siano corretti e avvisa i contatti se noti messaggi sospetti inviati a tuo nome. Non rispondere a richieste di denaro o codici che sembrano provenire da amici: verifica la loro identità attraverso un altro canale. Se non riesci più ad accedere al profilo, avvia la procedura ufficiale di recupero dell’account e segui le indicazioni di WhatsApp."
+        },
+        {
+          "type": "heading",
+          "text": "Conclusioni"
+        },
+        {
+          "type": "paragraph",
+          "text": "WhatsApp Web è uno strumento pratico e, se utilizzato attraverso i canali ufficiali, consente di gestire le conversazioni dal computer con la protezione prevista dal servizio. La sicurezza dipende però anche dalle autorizzazioni che concediamo: controllare periodicamente i dispositivi collegati, non scansionare QR sospetti e attivare le protezioni aggiuntive sono tre abitudini semplici che possono evitare molti problemi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Controlli regolarmente i dispositivi collegati a WhatsApp oppure lasci attive le sessioni anche sui computer che non usa più? Rispondi su YouTube!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Avvertenza: Le guide di ZazoomTek.it sono a scopo informativo. Le procedure possono variare in base al dispositivo. ZazoomTek declina ogni responsabilità per eventuali errori, perdita di dati, danni o malfunzionamenti derivanti dall'applicazione delle istruzioni. Si consiglia di seguire le indicazioni del produttore."
+        }
+      ],
+      "studio_blocks": true,
+      "source": "studio-editor",
+      "author": "Beppe",
+      "video_url": "",
+      "score": null,
+      "platform": "",
+      "cover_focus_x": 50,
+      "cover_focus_y": 50,
+      "cover_zoom": 100,
+      "cover_rotation": 0,
+      "pros": [],
+      "cons": [],
+      "updated_at": "2026-12-22T07:44:02.327Z",
+      "route_version": 2,
+      "public_slug": "whatsapp-web-guida-completa-collegare-pc-proteggere-proprio-account",
+      "public_path": "/guide/whatsapp-web-guida-completa-collegare-pc-proteggere-proprio-account",
+      "date": "2026-12-22",
+      "published_at": "2026-12-22T07:44:03.430Z"
+    },
+    {
       "slug": "chatgpt-conquista-le-ricerche-in-italia-l-intelligenza-artificiale-sta-cambiando-il-modo-di-trovare-informazioni",
       "title": "ChatGPT conquista le ricerche in Italia: l’intelligenza artificiale sta cambiando il modo di trovare informazioni",
       "category": "speciali",
