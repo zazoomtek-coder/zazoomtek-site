@@ -3,17 +3,17 @@
   "items": [
     {
       "source": "HDblog",
-      "title": "Huawei Mate 90 Pro Max con ventola di raffreddamento è ad un passo dall'uscita",
-      "url": "https://www.hdblog.it/smartphone/articoli/n681200/huawei-mate-90-pro-max-ventola-uscita/",
-      "image": "https://hd2.tudocdn.net/1393859?w=660",
+      "title": "Gemini ora può cercare e riassumere le chat di Google Messaggi",
+      "url": "https://www.hdblog.it/google/articoli/n681162/gemini-google-messaggi-ricerca-riassunto-chat-beta/",
+      "image": "https://hd2.tudocdn.net/1392935?w=660",
       "date": "2026-12-24",
       "from_feed": true
     },
     {
       "source": "SmartWorld",
-      "title": "WhatsApp inizia a proteggere i messaggi dai futuri computer quantistici: da quali chat parte",
-      "url": "https://www.smartworld.it/news/whatsapp-crittografia-post-quantistica-messaggi.html",
-      "image": "https://www.smartworld.it/images/2023/09/11/whatsapp-final-orig.jpg",
+      "title": "Recensione Sonos Beam Ultra: il suffisso se lo merita (e ora parla con ChatGPT e Claude)",
+      "url": "https://www.smartworld.it/recensioni/sonos-beam-ultra",
+      "image": "https://www.smartworld.it/images/2026/12/24/sonos-beam-ultra-recensione-orig.jpeg",
       "date": "2026-12-24",
       "from_feed": true
     },
@@ -27,25 +27,25 @@
     },
     {
       "source": "Tom's Hardware",
-      "title": "MongoDB Ops Manager, bug critico risolto: chiunque poteva essere admin",
-      "url": "https://www.tomshw.it/hardware/mongodb-ops-manager-chi-si-registra-puo-cambiare-la-password-admin",
-      "image": "https://cdn.tomshw.it/storage/media/2026/12/131723/mongodb-ops-manager-chi-si-registra-puo-cambiare-la-password-admin.png",
+      "title": "BLUETTI Elite 100 V2, a 949€ hai già il pannello per ricaricare al sole",
+      "url": "https://www.tomshw.it/altro/bluetti-elite-100-v2-a-949eur-hai-gia-il-pannello-per-ricaricare-al-sole",
+      "image": "https://cdn.tomshw.it/storage/media/2026/12/131736/tomshw-offer-2500631.png",
       "date": "2026-12-24",
       "from_feed": true
     },
     {
       "source": "Hardware Upgrade",
-      "title": "Tesla attiva la ricarica bidirezionale V2L in Europa su Model 3 e Model Y: quali versioni sono compatibili",
-      "url": "https://greenmove.hwupgrade.it/news/auto-elettriche/tesla-attiva-la-ricarica-bidirezionale-v2l-in-europa-su-model-3-e-model-y-quali-versioni-sono-compatibili_164029.html",
+      "title": "Programma spaziale cinese: nel 2027 ci saranno i test Mengzhou-1, Lanyue-1 e di Lunga Marcia 10",
+      "url": "https://www.hwupgrade.it/news/scienza-tecnologia/programma-spaziale-cinese-nel-2027-ci-saranno-i-test-mengzhou-1-lanyue-1-e-di-lunga-marcia-10_164031.html",
       "image": "",
       "date": "2026-12-24",
       "from_feed": true
     },
     {
       "source": "Punto Informatico",
-      "title": "Cosa c’è nel futuro di DAZN: vendita, IPO o Disney?",
-      "url": "https://www.punto-informatico.it/futuro-dazn-vendita-ipo-disney/",
-      "image": "https://www.punto-informatico.it/app/uploads/2026/12/dazn.jpg",
+      "title": "OpenAI ripristina l’uso del modello AI che organizza matrimoni",
+      "url": "https://www.punto-informatico.it/openai-ripristina-uso-modello-ai-organizza-matrimoni/",
+      "image": "https://www.punto-informatico.it/app/uploads/2026/12/OpenAI-3.jpg",
       "date": "2026-12-24",
       "from_feed": true
     }
