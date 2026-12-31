@@ -3,17 +3,17 @@
   "items": [
     {
       "source": "HDblog",
-      "title": "Huawei Nova 17, tanti nuovi dettagli e immagini di tutta la gamma",
-      "url": "https://www.hdblog.it/smartphone/articoli/n681726/huawei-nova-17-se-view-specifiche-immagini/",
-      "image": "https://hd2.tudocdn.net/1394624?w=660",
+      "title": "Con One UI 9.5 i Samsung Galaxy useranno le mail per ricordare appuntamenti e prenotazioni",
+      "url": "https://www.hdblog.it/smartphone/articoli/n681742/one-ui-9-5-samsung-galaxy-ai-email-integrazione/",
+      "image": "https://hd2.tudocdn.net/1371398?w=660",
       "date": "2026-12-31",
       "from_feed": true
     },
     {
       "source": "SmartWorld",
-      "title": "Passaporto batteria UE: cos'è e cosa cambia per chi compra e-bike, monopattini e non solo",
-      "url": "https://www.smartworld.it/news/passaporto-batteria-ue-ebike-monopattini.html",
-      "image": "https://www.smartworld.it/images/2026/12/31/passaporto-batteria-ue-orig.jpeg",
+      "title": "Ladybird arriva su Windows: finalmente un browser che non ha nulla a che fare con Chrome",
+      "url": "https://www.smartworld.it/news/ladybird-browser-windows-alpha-motore.html",
+      "image": "https://www.smartworld.it/images/2026/12/31/ladybird-orig.jpeg",
       "date": "2026-12-31",
       "from_feed": true
     },
@@ -27,25 +27,25 @@
     },
     {
       "source": "Tom's Hardware",
-      "title": "Audio stereo in poco spazio con Trust Thorne, ora a 36,64€",
-      "url": "https://www.tomshw.it/altro/audio-stereo-in-poco-spazio-con-trust-thorne-ora-a-3664eur",
-      "image": "https://cdn.tomshw.it/storage/media/2026/12/132504/tomshw-offer-2527226.png",
+      "title": "Allucinazioni in crescita: il caso di GPT-6.3 Astra",
+      "url": "https://www.tomshw.it/hardware/gpt-63-astra-un-test-rileva-5-punti-percentuali-di-allucinazioni",
+      "image": "https://cdn.tomshw.it/storage/media/2026/12/132559/gpt-6-3-astra-un-test-rileva-5-punti-percentuali-di-allucinazioni.png",
       "date": "2026-12-31",
       "from_feed": true
     },
     {
       "source": "Hardware Upgrade",
-      "title": "AliExpress inaugura il 2027 con il Local Day: nuovi coupon per sconti fino a 50 euro e 15 euro con PayPal",
-      "url": "https://www.hwupgrade.it/news/web/aliexpress-inaugura-il-2027-con-il-local-day-nuovi-coupon-per-sconti-fino-a-50-euro-e-15-euro-con-paypal_164273.html",
+      "title": "Portatili ASUS, falla di sicurezza in un driver del touchpad: come rimuoverla in pochi passaggi",
+      "url": "https://www.hwupgrade.it/news/portatili/portatili-asus-falla-di-sicurezza-in-un-driver-del-touchpad-come-rimuoverla-in-pochi-passaggi_164269.html",
       "image": "",
       "date": "2026-12-31",
       "from_feed": true
     },
     {
       "source": "Punto Informatico",
-      "title": "Attacchi informatici in Italia: oltre 1.400 in tre mesi",
-      "url": "https://www.punto-informatico.it/attacchi-informatici-italia-oltre-1400-tre-mesi/",
-      "image": "https://www.punto-informatico.it/app/uploads/2026/12/Attacchi-informatici-Italia.jpg",
+      "title": "Il 2027 che ci aspetta: con l’AI, stiamo cambiando anche noi",
+      "url": "https://www.punto-informatico.it/il-2027-che-ci-aspetta-con-lai-stiamo-cambiando-anche-noi/",
+      "image": "https://www.punto-informatico.it/app/uploads/2026/12/2027.jpg",
       "date": "2026-12-31",
       "from_feed": true
     }
