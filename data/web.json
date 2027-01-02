@@ -1,52 +1,52 @@
 {
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "items": [
     {
       "source": "HDblog",
-      "title": "Windows NT 4.0 gira su PlayStation 2: Word e DOOM funzionano",
-      "url": "https://www.hdblog.it/windows/articoli/n681786/windows-nt-4-playstation-2-ps2nt-porting/",
-      "image": "https://hd2.tudocdn.net/1186935?w=660",
-      "date": "2027-01-01",
+      "title": "Plaud, violazione dei dati: registrazioni e trascrizioni AI a rischio",
+      "url": "https://www.hdblog.it/sicurezza/articoli/n681803/plaud-attacco-cloud-registrazioni-trascrizioni/",
+      "image": "https://hd2.tudocdn.net/1281774?w=660",
+      "date": "2027-01-02",
       "from_feed": true
     },
     {
       "source": "SmartWorld",
-      "title": "Sembra carta, ragiona come un tablet e batte la gabbia dorata dei Kindle: la recensione di BOOX Note Air6 C",
-      "url": "https://www.smartworld.it/recensioni/boox-note-air6-c",
-      "image": "https://www.smartworld.it/images/2026/12/31/boox-note-air6-c-recensione-orig.jpg",
-      "date": "2027-01-01",
+      "title": "Gmail cambia il menu Impostazioni su Android e iOS: le opzioni ora sono divise in sei categorie",
+      "url": "https://www.smartworld.it/news/gmail-nuovo-menu-impostazioni-android-ios.html",
+      "image": "https://www.smartworld.it/images/2025/03/20/gemini-in-gmail-per-android-orig.jpg",
+      "date": "2027-01-02",
       "from_feed": true
     },
     {
       "source": "DDay.it",
-      "title": "Anthropic ha inviato per due anni e mezzo i titoli delle chat di Claude a una società esterna. Come controllare su Mac e Windows",
-      "url": "https://www.dday.it/redazione/60084/anthropic-ha-inviato-per-due-anni-e-mezzo-i-titoli-delle-chat-di-claude-a-una-societa-esterna-come-controllare-su-mac-e-windows",
+      "title": "Homey aveva affidato all’IA l’accesso agli ordini. Hanno bucato il fornitore e rubato i dati",
+      "url": "https://www.dday.it/redazione/60085/homey-aveva-affidato-allia-laccesso-agli-ordini-hanno-bucato-il-fornitore-e-rubato-i-dati",
       "image": "",
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "from_feed": true
     },
     {
       "source": "Tom's Hardware",
-      "title": "Reolink E1 Outdoor Pro con Home Hub Pro a 305,98€, video 4K senza canoni",
-      "url": "https://www.tomshw.it/altro/reolink-e1-outdoor-pro-con-home-hub-pro-a-30598eur-video-4k-senza-canoni",
-      "image": "https://cdn.tomshw.it/storage/media/2027/01/132690/tomshw-offer-2535252.png",
-      "date": "2027-01-01",
+      "title": "EcoFlow DELTA Pro Ultra alimenta anche i carichi pesanti di casa a 4999€",
+      "url": "https://www.tomshw.it/altro/ecoflow-delta-pro-ultra-alimenta-anche-i-carichi-pesanti-di-casa-a-4999eur",
+      "image": "https://cdn.tomshw.it/storage/media/2027/01/132723/tomshw-offer-2535843.png",
+      "date": "2027-01-02",
       "from_feed": true
     },
     {
       "source": "Hardware Upgrade",
-      "title": "Honor esagera: il prossimo smartphone avrà una batteria da 13.500 mAh",
-      "url": "https://www.hwupgrade.it/news/telefonia/honor-esagera-il-prossimo-smartphone-avra-una-batteria-da-13500-mah_164267.html",
+      "title": "Le migliori offerte su AliExpress: Sony WH-1000XM6, smartphone, processori AMD Ryzen e SSD a prezzi interessanti",
+      "url": "https://www.hwupgrade.it/news/periferiche/le-migliori-offerte-su-aliexpress-sony-wh-1000xm6-smartphone-processori-amd-ryzen-e-ssd-a-prezzi-interessanti_164290.html",
       "image": "",
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "from_feed": true
     },
     {
       "source": "Punto Informatico",
-      "title": "Nuovo sito web? Con l’IA di Hostinger crearlo diventa semplice e conveniente (da 1,99€/mese)",
-      "url": "https://www.punto-informatico.it/nuovo-sito-web-con-lia-di-hostinger-crearlo-diventa-semplice-e-conveniente-da-199e-mese/",
-      "image": "https://www.punto-informatico.it/app/uploads/2026/04/hostinger-4.jpg",
-      "date": "2027-01-01",
+      "title": "TF Mastercard Gold di TF Bank: zero canone, assicurazione viaggio inclusa e fino a 55 giorni senza interessi",
+      "url": "https://www.punto-informatico.it/tf-mastercard-gold-di-tf-bank-zero-canone-assicurazione-viaggio-inclusa-e-fino-a-55-giorni-senza-interessi/",
+      "image": "https://www.punto-informatico.it/app/uploads/2027/01/TF-Mastercard-Gold.jpg",
+      "date": "2027-01-02",
       "from_feed": true
     }
   ]
